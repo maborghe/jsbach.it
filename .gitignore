@@ -1,0 +1,90 @@
+############################
+# WordPress Core
+############################
+
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade/
+
+# Keep only what you build
+!/wp-content/plugins/
+!/wp-content/themes/
+!/wp-content/mu-plugins/
+
+# Ignore other wp-content stuff by default
+/wp-content/*
+
+############################
+# Uploads & generated files
+############################
+
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/wflogs/
+/wp-content/ai1wm-backups/
+/wp-content/backups/
+/wp-content/updraft/
+/wp-content/debug.log
+
+############################
+# Config & secrets
+############################
+
+wp-config.php
+.env
+.env.*
+
+############################
+# Dependency folders
+############################
+
+/vendor/
+/node_modules/
+
+############################
+# Build artifacts
+############################
+
+/dist/
+/build/
+/coverage/
+
+############################
+# OS / editor junk
+############################
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+############################
+# Composer / npm
+############################
+
+composer.lock
+package-lock.json
+yarn.lock
+
+############################
+# PHPUnit
+############################
+
+.phpunit.result.cache
+
+############################
+# Optional: ignore all SQL dumps
+############################
+
+*.sql
+*.sqlite
+
+db_data/
+wordpress_data/
