@@ -1,0 +1,19 @@
+{
+  "apiVersion": 2,
+  "name": "jsbach_it/titled-paragraph",
+  "title": "Titled Paragraph",
+  "category": "widgets",
+  "icon": "layout",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Default heading"
+    },
+    "content": {
+      "type": "string",
+      "default": "Default content"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css"
+}

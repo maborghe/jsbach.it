@@ -1,0 +1,76 @@
+{
+  "styles": {
+    "typography": {
+      "fontStyle": "normal",
+      "fontWeight": "400",
+      "fontFamily": "var:preset|font-family|alegreya"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--alegreya)",
+          "fontStyle": "normal",
+          "fontWeight": "400"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--alegreya)",
+          "fontStyle": "italic",
+          "fontWeight": "400"
+        }
+      },
+      "link": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|alegreya"
+        }
+      },
+      "caption": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|alegreya"
+        }
+      },
+      "button": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|alegreya"
+        }
+      }
+    }
+  },
+  "settings": {
+    "typography": {
+      "fontFamilies": {
+        "theme": [
+          {
+            "name": "Alegreya",
+            "slug": "alegreya",
+            "fontFamily": "Alegreya, serif",
+            "fontFace": [
+              {
+                "src": "http://localhost:8000/wp-content/uploads/fonts/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNGKBII-aCisSGVrw.woff2",
+                "fontWeight": "600",
+                "fontStyle": "normal",
+                "fontFamily": "Alegreya"
+              },
+              {
+                "src": "http://localhost:8000/wp-content/uploads/fonts/4UaSrEBBsBhlBjvfkSLk3abBFkvpkARTPlbgv6qjkySFr9V9.woff2",
+                "fontWeight": "400",
+                "fontStyle": "italic",
+                "fontFamily": "Alegreya"
+              },
+              {
+                "src": "http://localhost:8000/wp-content/uploads/fonts/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNG9hUI-aCisSGVrw.woff2",
+                "fontWeight": "400",
+                "fontStyle": "normal",
+                "fontFamily": "Alegreya",
+                "preview": "https://s.w.org/images/fonts/wp-6.7/previews/alegreya/alegreya-400-normal.svg"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "isGlobalStylesUserThemeJSON": true,
+  "version": 1
+}

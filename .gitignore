@@ -1,55 +1,59 @@
 ############################
-# WordPress Core
+# Database volume
 ############################
 
-/wp-admin/
-/wp-includes/
-/wp-content/index.php
-/wp-content/languages/
-/wp-content/upgrade/
-
-# Keep only what you build
-!/wp-content/plugins/
-!/wp-content/themes/
-!/wp-content/mu-plugins/
-
-# Ignore other wp-content stuff by default
-/wp-content/*
+db_data/
 
 ############################
-# Uploads & generated files
+# WordPress core (not custom code)
 ############################
 
-/wp-content/uploads/
-/wp-content/cache/
-/wp-content/wflogs/
-/wp-content/ai1wm-backups/
-/wp-content/backups/
-/wp-content/updraft/
-/wp-content/debug.log
+wordpress_data/wp-admin/
+wordpress_data/wp-includes/
+wordpress_data/wp-*.php
+wordpress_data/index.php
+wordpress_data/license.txt
+wordpress_data/readme.html
+wordpress_data/xmlrpc.php
+wordpress_data/.htaccess
+
+############################
+# WordPress config (may contain secrets)
+############################
+
+wordpress_data/wp-config.php
+wordpress_data/wp-config-docker.php
+wordpress_data/wp-config-sample.php
+
+############################
+# wp-content: ignore everything by default,
+# then allow only our custom code
+############################
+
+wordpress_data/wp-content/*
+
+# Our custom theme
+!wordpress_data/wp-content/themes/
+wordpress_data/wp-content/themes/*
+!wordpress_data/wp-content/themes/jsbach/
+
+# Our custom plugins
+!wordpress_data/wp-content/plugins/
+wordpress_data/wp-content/plugins/*
+!wordpress_data/wp-content/plugins/jsbach_it/
+!wordpress_data/wp-content/plugins/custom-cpt/
+!wordpress_data/wp-content/plugins/table-libri/
+!wordpress_data/wp-content/plugins/parole/
+
+# node_modules inside plugins (never track)
+wordpress_data/wp-content/plugins/**/node_modules/
 
 ############################
 # Config & secrets
 ############################
 
-wp-config.php
 .env
 .env.*
-
-############################
-# Dependency folders
-############################
-
-/vendor/
-/node_modules/
-
-############################
-# Build artifacts
-############################
-
-/dist/
-/build/
-/coverage/
 
 ############################
 # OS / editor junk
@@ -66,9 +70,11 @@ Thumbs.db
 *.iml
 
 ############################
-# Composer / npm
+# Composer / npm (root level)
 ############################
 
+vendor/
+node_modules/
 composer.lock
 package-lock.json
 yarn.lock
@@ -80,11 +86,8 @@ yarn.lock
 .phpunit.result.cache
 
 ############################
-# Optional: ignore all SQL dumps
+# SQL dumps
 ############################
 
 *.sql
 *.sqlite
-
-db_data/
-wordpress_data/

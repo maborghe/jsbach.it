@@ -1,0 +1,53 @@
+/*
+Theme Name: JSBach Theme
+Template: twentytwentyfive
+*/
+
+.wp-block-post-title {
+    position: relative;
+    left: -100px;
+}
+
+.jsbach-titled-paragraph {
+    position: relative;
+    left: -100px;
+}
+
+.jsbach-paragraph-title {
+    position: relative;
+    left: -100px;
+}
+
+.jsbach-paragraph-text {
+    position: relative;
+    left: +0px;
+}
+
+.site-header {
+  background-color: #000;
+}
+
+.chi-siamo-wrapper {
+  position: relative;
+}
+
+.chi-siamo-title {
+  position: absolute;
+  left: -162px;      /* 150px width + 12px gap */
+  width: 150px;
+  text-align: right;
+  margin: 0;
+}
+
+.chi-siamo-text {
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width:768px){
+  .chi-siamo-title{
+    position: relative;
+    top: 0;
+    margin-bottom: 15px;
+  }
+}
