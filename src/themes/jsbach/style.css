@@ -51,3 +51,47 @@ Template: twentytwentyfive
     margin-bottom: 15px;
   }
 }
+
+/* =============================================
+   Caffè con Bach page
+   ============================================= */
+.page-caffe-con-bach {
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 2rem 1rem;
+}
+
+.caffe-intro {
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.caffe-intro__heading {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.caffe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .caffe-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .caffe-grid {
+    grid-template-columns: 1fr;
+  }
+}
