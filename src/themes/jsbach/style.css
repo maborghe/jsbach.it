@@ -33,8 +33,8 @@ Template: twentytwentyfive
 
 .chi-siamo-title {
   position: absolute;
-  left: -162px;      /* 150px width + 12px gap */
-  width: 150px;
+  right: 12px;
+  max-width: 200px;
   text-align: right;
   margin: 0;
 }
