@@ -8,6 +8,7 @@ add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
     register_block_type( __DIR__ . '/build/caffe-episode' );
     register_block_type( __DIR__ . '/build/side-heading' );
+    register_block_type( __DIR__ . '/build/site-nav' );
 });
 
 

@@ -1,0 +1,112 @@
+/* ===========================================
+   jsbach/site-nav — top navigation bar
+   =========================================== */
+
+/* ---- Top-level list ---- */
+.jsbach-site-nav {
+    width: 100%;
+}
+
+.jsbach-nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* ---- Each top-level item ---- */
+.jsbach-nav-item {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    position: relative; /* anchor for the submenu */
+}
+
+/* ---- Top-level link (icon + label stacked) ---- */
+.jsbach-nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    width: 100%;
+    padding: 0.75rem 0.5rem;
+    text-decoration: none;
+    color: #fff;
+    font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.2;
+    transition: opacity 0.15s ease;
+}
+
+.jsbach-nav-link:hover,
+.jsbach-nav-link:focus {
+    opacity: 0.8;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* ---- Icon inside the link ---- */
+.jsbach-nav-icon img {
+    display: block;
+    max-height: 36px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* ---- Label ---- */
+.jsbach-nav-label {
+    white-space: nowrap;
+}
+
+/* ---- Submenu (dropdown) ---- */
+.jsbach-nav-submenu {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 200px;
+    background: #000;
+    z-index: 1000;
+    border-top: 2px solid #333;
+}
+
+/* Show on hover or when the parent has keyboard focus inside */
+.jsbach-nav-item:hover .jsbach-nav-submenu,
+.jsbach-nav-item:focus-within .jsbach-nav-submenu {
+    display: block;
+}
+
+.jsbach-nav-submenu li {
+    margin: 0;
+    padding: 0;
+}
+
+.jsbach-nav-submenu-link {
+    display: block;
+    padding: 0.45rem 1.25rem;
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    transition: background 0.12s ease;
+}
+
+.jsbach-nav-submenu-link:hover,
+.jsbach-nav-submenu-link:focus {
+    background: #222;
+    color: #fff;
+    text-decoration: none;
+}
