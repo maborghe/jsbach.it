@@ -61,8 +61,17 @@ Template: twentytwentyfive
   padding: 2rem 1rem;
 }
 
+.caffe-page-title {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
 .caffe-intro {
-  max-width: 720px;
+  max-width: 920px;
   margin-inline: auto;
   margin-bottom: 3rem;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
@@ -70,12 +79,42 @@ Template: twentytwentyfive
   line-height: 1.7;
 }
 
-.caffe-intro__heading {
-  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
+/* Side-section: CSS grid with heading in left column, text in right */
+.jsbach-side-section {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  column-gap: 1.5rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.jsbach-side-heading {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: right;
+  padding-top: 0.2em; /* nudge to align with first text line */
+}
+
+/* All siblings of the heading go in the right column */
+.jsbach-side-section > :not(.jsbach-side-heading) {
+  grid-column: 2;
+}
+
+@media (max-width: 640px) {
+  .jsbach-side-section {
+    grid-template-columns: 1fr;
+  }
+
+  .jsbach-side-heading {
+    grid-column: 1;
+    text-align: left;
+    margin-bottom: 0.5rem;
+    padding-top: 0;
+  }
+
+  .jsbach-side-section > :not(.jsbach-side-heading) {
+    grid-column: 1;
+  }
 }
 
 .caffe-grid {

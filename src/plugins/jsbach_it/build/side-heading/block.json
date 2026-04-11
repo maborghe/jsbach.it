@@ -1,0 +1,26 @@
+{
+  "apiVersion": 3,
+  "name": "jsbach/side-heading",
+  "title": "Side Heading",
+  "category": "text",
+  "icon": "heading",
+  "description": "A section heading displayed to the side of the main content. Wrap adjacent content in a jsbach-side-section container.",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "h2",
+        "h3",
+        "h4"
+      ],
+      "default": "h2"
+    }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css"
+}
