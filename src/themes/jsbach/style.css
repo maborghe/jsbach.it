@@ -80,7 +80,7 @@ Template: twentytwentyfive
   margin-inline: auto;
   margin-bottom: 3rem;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
-  font-size: 1.1rem;
+  font-size: var(--wp--preset--font-size--medium);
   line-height: 1.7;
 }
 

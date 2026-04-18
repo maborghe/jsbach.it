@@ -11,7 +11,7 @@ $episodes  = file_exists( $data_file ) ? require $data_file : [];
 
 <main class="wp-site-blocks page-caffe-con-bach">
 
-    <h1 class="caffe-page-title">Un caffè con JSBach.it</h1>
+    <h1 class="wp-block-post-title">Un caffè con JSBach.it</h1>
 
     <section class="caffe-intro">
 
