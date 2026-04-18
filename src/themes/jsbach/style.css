@@ -3,6 +3,10 @@ Theme Name: JSBach Theme
 Template: twentytwentyfive
 */
 
+:root {
+  --wp--preset--font-size--medium: 30px;
+}
+
 .wp-block-post-title {
     position: relative;
     left: -100px;
