@@ -6,6 +6,7 @@ Template: twentytwentyfive
 :root {
   --wp--preset--font-size--medium: 30px;
   --wp--preset--font-size--x-large: 84px;
+  --wp--preset--font-size--xx-large: 84px;
 }
 
 .wp-block-post-title {
@@ -135,7 +136,7 @@ Template: twentytwentyfive
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: var(--wp--preset--font-size--xx-large);
   text-align: center;
   margin-bottom: 2rem;
 }
