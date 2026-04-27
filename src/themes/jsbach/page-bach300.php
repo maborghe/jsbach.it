@@ -9,9 +9,9 @@ $cards = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300.php';
 
 <main class="wp-site-blocks page-bach300">
 
-    <h1 class="bach300-page-title">300 anni di Bach</h1>
+    <h1 class="wp-block-post-title">300 anni di Bach</h1>
 
-    <p class="bach300-intro">Da secoli ci si stupisce di fronte all&#8217;immortalità della musica di J. S. Bach, studiandola, ascoltandola, suonandola e riscoprendola giorno dopo giorno. JSBach.it &#8211; Società Bachiana Italiana ha scelto di celebrarla ripercorrendo nel corso dei prossimi anni una lunga serie di anniversari, attraverso i quali ricostruire una sezione significativa della carriera e della produzione musicale di Bach.</p>
+    <p>Da secoli ci si stupisce di fronte all&#8217;immortalità della musica di J. S. Bach, studiandola, ascoltandola, suonandola e riscoprendola giorno dopo giorno. JSBach.it &#8211; Società Bachiana Italiana ha scelto di celebrarla ripercorrendo nel corso dei prossimi anni una lunga serie di anniversari, attraverso i quali ricostruire una sezione significativa della carriera e della produzione musicale di Bach.</p>
 
     <?php if ( ! empty( $cards ) ) : ?>
     <div class="bach300-grid">
