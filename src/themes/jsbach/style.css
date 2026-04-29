@@ -38,8 +38,8 @@ p {
 }
 
 .jsbach-paragraph-text {
-    position: relative;font-size
-    left: +0px;
+    position: relative;
+    left: 0;
 }
 
 .site-header {
@@ -48,27 +48,48 @@ p {
 
 .chi-siamo-wrapper {
   position: relative;
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr);
+  column-gap: 43px;
+  align-items: start;
+  width: 100%;
+  max-width: 1136px;
+  margin-inline: auto;
 }
 
-.chi-siamo-title {
-  position: absolute;
-  left: -212px;
-  width: 200px;
+.chi-siamo-wrapper .chi-siamo-title {
+  grid-column: 1;
+  grid-row: 1;
+  position: static;
+  width: auto;
+  max-width: none;
+  margin: 0;
   text-align: right;
-  margin: 0;
   font-size: 22px;
+  line-height: 1.4;
 }
 
-.chi-siamo-text {
+.chi-siamo-wrapper .chi-siamo-text {
+  grid-column: 2;
+  max-width: none;
   margin: 0;
+}
+
+.chi-siamo-wrapper .chi-siamo-text + .chi-siamo-text {
+  margin-top: 1.5rem;
 }
 
 /* Mobile */
 @media (max-width:768px){
-  .chi-siamo-title{
+  .chi-siamo-wrapper{
+    display: block;
+  }
+
+  .chi-siamo-wrapper .chi-siamo-title{
     position: relative;
     top: 0;
     margin-bottom: 15px;
+    text-align: left;
   }
 }
 
@@ -76,7 +97,7 @@ p {
    Caffè con Bach page
    ============================================= */
 .page-caffe-con-bach {
-  max-width: 1100px;
+  max-width: 1136px;
   margin-inline: auto;
   padding: 2rem 1rem;
 }
@@ -91,7 +112,7 @@ p {
 }
 
 .caffe-intro {
-  max-width: 920px;
+  max-width: none;
   margin-inline: auto;
   margin-bottom: 3rem;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
@@ -100,8 +121,6 @@ p {
 }
 
 .page-caffe-con-bach .chi-siamo-wrapper {
-  max-width: 645px;
-  margin-inline: auto;
   margin-bottom: 2rem;
 }
 
@@ -111,18 +130,6 @@ p {
 
 .page-caffe-con-bach .chi-siamo-text + .chi-siamo-text {
   margin-top: 1.5rem;
-}
-
-@media (max-width: 768px) {
-  .page-caffe-con-bach .chi-siamo-wrapper {
-    max-width: 920px;
-  }
-
-  .page-caffe-con-bach .chi-siamo-title {
-    left: 0;
-    width: auto;
-    text-align: left;
-  }
 }
 
 /* =============================================
