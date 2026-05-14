@@ -15,7 +15,7 @@ return [
     [
         'image' => '/wp-content/uploads/2026/04/am25-card.avif',
         'link'  => '/bach300/am25',
-        'alt'   => 'Arie &amp; Melodie 2025',
+        'alt'   => 'AM25 - Anna Magdalena Bach 2025',
     ],
     [
         'image' => '/wp-content/uploads/2026/04/cu26-card.avif',

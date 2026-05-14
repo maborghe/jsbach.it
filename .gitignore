@@ -45,6 +45,14 @@ wordpress_data/wp-content/plugins/*
 !wordpress_data/wp-content/plugins/table-libri/
 !wordpress_data/wp-content/plugins/parole/
 
+# Track localized media for the AM25 Bach300 port only
+!wordpress_data/wp-content/uploads/
+wordpress_data/wp-content/uploads/*
+!wordpress_data/wp-content/uploads/bach300/
+wordpress_data/wp-content/uploads/bach300/*
+!wordpress_data/wp-content/uploads/bach300/am25/
+!wordpress_data/wp-content/uploads/bach300/am25/**
+
 # node_modules inside plugins (never track)
 wordpress_data/wp-content/plugins/**/node_modules/
 

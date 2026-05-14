@@ -343,6 +343,192 @@ p {
   margin-bottom: 0.5rem !important;
 }
 
+.bach300-cc25-sr-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page-bach300-cc25 .bach300-child-banner,
+.page-bach300-am25 .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-cc25 .bach300-child-content {
+  max-width: 1185px;
+}
+
+.bach300-cc25-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.bach300-cc25-intro {
+  max-width: 980px;
+  margin: 0 auto 3rem;
+  padding: 0 1rem;
+}
+
+.bach300-cc25-intro p {
+  max-width: none;
+  margin: 0;
+}
+
+.bach300-cc25-intro p + p {
+  margin-top: 1.5rem;
+}
+
+.page-bach300-cc25 .chi-siamo-wrapper {
+  max-width: 1185px;
+  margin-bottom: 3rem;
+}
+
+.page-bach300-cc25 .chi-siamo-title {
+  margin-top: 0;
+  color: #000;
+  letter-spacing: 2.2px;
+}
+
+.page-bach300-cc25 .chi-siamo-text,
+.bach300-cc25-section__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page-bach300-cc25 .chi-siamo-text p,
+.bach300-cc25-section__body p {
+  max-width: none;
+  margin: 0;
+}
+
+.bach300-cc25-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 399px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-cc25-video-card,
+.bach300-cc25-rubrica-card {
+  display: block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-cc25-video-card:hover,
+.bach300-cc25-video-card:focus-visible,
+.bach300-cc25-rubrica-card:hover,
+.bach300-cc25-rubrica-card:focus-visible {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.bach300-cc25-video-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 399 / 223;
+  object-fit: cover;
+}
+
+.bach300-cc25-rubriche-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-cc25-rubrica-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.bach300-cc25-initiatives {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.bach300-cc25-initiative {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.bach300-cc25-initiative__date {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3333333333;
+  color: #1b1b1b;
+}
+
+.bach300-cc25-initiative__location {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-cc25-initiative__date,
+.bach300-cc25-initiative__location,
+.bach300-cc25-initiative__line,
+.bach300-cc25-initiative__title {
+  margin: 0;
+}
+
+.bach300-cc25-initiative__title {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-cc25-initiative__line {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-cc25-initiative__line--highlight {
+  color: #e40c1d;
+}
+
+@media (max-width: 1100px) {
+  .bach300-cc25-video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .bach300-cc25-rubriche-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+}
+
 .bach300-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -374,8 +560,36 @@ p {
     padding-bottom: 3rem;
   }
 
+  .page-bach300-cc25 .bach300-child-banner,
+  .page-bach300-am25 .bach300-child-banner {
+    margin-bottom: 2rem;
+  }
+
   .bach300-child-content {
     padding: 0 1rem;
+  }
+
+  .bach300-cc25-intro {
+    margin-bottom: 2rem;
+  }
+
+  .bach300-cc25-video-grid,
+  .bach300-cc25-rubriche-grid {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .bach300-cc25-initiative__date,
+  .bach300-cc25-initiative__location {
+    font-size: 26px;
+  }
+
+  .bach300-cc25-initiative__title {
+    font-size: 30px;
+  }
+
+  .bach300-cc25-initiative__line {
+    font-size: 24px;
   }
 
   .bach300-child-links {
@@ -422,5 +636,1030 @@ p {
 @media (max-width: 540px) {
   .caffe-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* =============================================
+   AM25 page
+   ============================================= */
+.page-bach300-am25 .bach300-child-content {
+  max-width: 1185px;
+}
+
+.bach300-am25-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.bach300-am25-intro {
+  max-width: 980px;
+  margin: 0 auto 3rem;
+  padding: 0 1rem;
+}
+
+.bach300-am25-intro p {
+  max-width: none;
+  margin: 0;
+}
+
+.bach300-am25-intro p + p {
+  margin-top: 1.5rem;
+}
+
+.page-bach300-am25 .chi-siamo-wrapper {
+  max-width: 1185px;
+  margin-bottom: 3rem;
+}
+
+.page-bach300-am25 .chi-siamo-title {
+  margin-top: 0;
+  color: #000;
+  letter-spacing: 2.2px;
+}
+
+.page-bach300-am25 .chi-siamo-text,
+.bach300-am25-section__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page-bach300-am25 .chi-siamo-text p,
+.bach300-am25-section__body p {
+  max-width: none;
+  margin: 0;
+}
+
+.bach300-am25-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 399px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-am25-video-card,
+.bach300-am25-rubrica-card,
+.bach300-am25-study__cover {
+  display: block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-am25-video-card:hover,
+.bach300-am25-video-card:focus-visible,
+.bach300-am25-rubrica-card:hover,
+.bach300-am25-rubrica-card:focus-visible,
+.bach300-am25-study__cover:hover,
+.bach300-am25-study__cover:focus-visible {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.bach300-am25-video-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 399 / 223;
+  object-fit: cover;
+}
+
+.bach300-am25-rubriche-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-am25-rubrica-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.bach300-am25-studies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 280px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-am25-study {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 280px;
+  max-width: 100%;
+}
+
+.bach300-am25-study__cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 280 / 392;
+  object-fit: cover;
+}
+
+.bach300-am25-study__citation {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 25px;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-am25-study__authors {
+  font-weight: 700;
+}
+
+.bach300-am25-study__title,
+.bach300-am25-study__publication {
+  font-style: italic;
+}
+
+.bach300-am25-initiatives {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.bach300-am25-initiative {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.bach300-am25-initiative__date {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3333333333;
+  color: #1b1b1b;
+}
+
+.bach300-am25-initiative__location {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-am25-initiative__date,
+.bach300-am25-initiative__location,
+.bach300-am25-initiative__line,
+.bach300-am25-initiative__title {
+  margin: 0;
+}
+
+.bach300-am25-initiative__title {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-am25-initiative__line {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-am25-initiative__line--highlight {
+  color: #e40c1d;
+}
+
+@media (max-width: 1100px) {
+  .bach300-am25-video-grid,
+  .bach300-am25-rubriche-grid,
+  .bach300-am25-studies-grid {
+    width: 100%;
+  }
+
+  .bach300-am25-video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bach300-am25-rubriche-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .bach300-am25-studies-grid {
+    grid-template-columns: repeat(2, minmax(0, 280px));
+  }
+}
+
+@media (max-width: 760px) {
+  .bach300-am25-intro {
+    margin-bottom: 2rem;
+  }
+
+  .bach300-am25-video-grid,
+  .bach300-am25-rubriche-grid,
+  .bach300-am25-studies-grid {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .bach300-am25-study {
+    width: 100%;
+  }
+
+  .bach300-am25-study__citation,
+  .bach300-am25-initiative__line {
+    font-size: 24px;
+  }
+
+  .bach300-am25-initiative__date,
+  .bach300-am25-initiative__location {
+    font-size: 26px;
+  }
+
+  .bach300-am25-initiative__title {
+    font-size: 30px;
+  }
+}
+
+/* =============================================
+   JP24 page
+   ============================================= */
+.page-bach300-jp24 .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-jp24 .bach300-child-content {
+  max-width: 1185px;
+}
+
+.bach300-jp24-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1385 / 262;
+  object-fit: cover;
+}
+
+.bach300-jp24-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin: 0 0 3rem;
+}
+
+.bach300-jp24-link {
+  display: block;
+  width: 241px;
+  min-height: 89px;
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+.bach300-jp24-link:hover,
+.bach300-jp24-link:focus-visible {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.95;
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+
+.bach300-jp24-link--mostra {
+  background: #652d90;
+}
+
+.bach300-jp24-link--convegni {
+  background: #8051a2;
+}
+
+.bach300-jp24-link--pacchetto-didattico {
+  background: #9a73b6;
+}
+
+.bach300-jp24-link--iniziative {
+  background: #b296c7;
+}
+
+.bach300-jp24-link--inline {
+  margin-top: 0.5rem;
+}
+
+.bach300-jp24-link__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 89px;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.bach300-jp24-link__label {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.3333333333;
+  white-space: nowrap;
+}
+
+.bach300-jp24-link__icon {
+  display: block;
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+.bach300-jp24-link__icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: #fff;
+}
+
+.page-bach300-jp24 .chi-siamo-wrapper {
+  max-width: 1185px;
+  margin-bottom: 3rem;
+}
+
+.page-bach300-jp24 .chi-siamo-title {
+  margin-top: 0;
+  color: #000;
+  letter-spacing: 2.2px;
+}
+
+.page-bach300-jp24 .chi-siamo-text,
+.bach300-jp24-section__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page-bach300-jp24 .chi-siamo-text p,
+.bach300-jp24-section__body p {
+  max-width: none;
+  margin: 0;
+}
+
+.bach300-jp24-section__body a:not(.bach300-jp24-link):not(.bach300-jp24-lesson__image):not(.bach300-jp24-preview) {
+  color: #652d90;
+}
+
+.bach300-jp24-conferences {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.bach300-jp24-conference {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bach300-jp24-conference__days {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.bach300-jp24-conference__day {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bach300-jp24-conference__date,
+.bach300-jp24-conference__location,
+.bach300-jp24-conference__entry-title,
+.bach300-jp24-conference__entry-speaker,
+.bach300-jp24-conference__entry-label,
+.bach300-jp24-conference__note {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  color: #000;
+}
+
+.bach300-jp24-conference__date {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3333333333;
+}
+
+.bach300-jp24-conference__location {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.bach300-jp24-conference__entries {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bach300-jp24-conference__entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.bach300-jp24-conference__entry-title {
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.bach300-jp24-conference__entry-speaker,
+.bach300-jp24-conference__note {
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.bach300-jp24-conference__entry-label {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.bach300-jp24-lessons {
+  display: grid;
+  grid-template-columns: repeat(2, 333px);
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-jp24-lesson {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 333px;
+  max-width: 100%;
+}
+
+.bach300-jp24-lesson__image,
+.bach300-jp24-preview {
+  display: block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-lesson__image:hover,
+.bach300-jp24-lesson__image:focus-visible,
+.bach300-jp24-preview:hover,
+.bach300-jp24-preview:focus-visible {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-lesson__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 333 / 186;
+  object-fit: cover;
+}
+
+.bach300-jp24-lesson__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.bach300-jp24-lesson__label,
+.bach300-jp24-lesson__author,
+.bach300-jp24-resource__link {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 25px;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-jp24-lesson__label {
+  font-weight: 700;
+}
+
+.bach300-jp24-lesson__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-jp24-resource {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bach300-jp24-previews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 500px));
+  gap: 2rem;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-jp24-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d6cae4;
+}
+
+.bach300-jp24-initiatives {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.bach300-jp24-initiative {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.bach300-jp24-initiative__date,
+.bach300-jp24-initiative__location,
+.bach300-jp24-initiative__line,
+.bach300-jp24-initiative__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+}
+
+.bach300-jp24-initiative__date {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3333333333;
+  color: #1b1b1b;
+}
+
+.bach300-jp24-initiative__location {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-jp24-initiative__title {
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-jp24-initiative__line {
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #000;
+}
+
+.bach300-jp24-initiative__line--highlight {
+  color: #e40c1d;
+}
+
+@media (max-width: 1100px) {
+  .bach300-jp24-lessons,
+  .bach300-jp24-previews {
+    width: 100%;
+  }
+
+  .bach300-jp24-lessons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bach300-jp24-previews {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .page-bach300-jp24 .bach300-child-banner {
+    margin-bottom: 2rem;
+  }
+
+  .bach300-jp24-links {
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .bach300-jp24-link {
+    width: 100%;
+  }
+
+  .bach300-jp24-link__label {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .bach300-jp24-conference__date,
+  .bach300-jp24-conference__location,
+  .bach300-jp24-initiative__date,
+  .bach300-jp24-initiative__location {
+    font-size: 26px;
+  }
+
+  .bach300-jp24-conference__entry-title,
+  .bach300-jp24-initiative__title,
+  .bach300-jp24-lesson__title {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-conference__entry-speaker,
+  .bach300-jp24-conference__entry-label,
+  .bach300-jp24-conference__note,
+  .bach300-jp24-initiative__line,
+  .bach300-jp24-lesson__label,
+  .bach300-jp24-lesson__author,
+  .bach300-jp24-resource__link {
+    font-size: 24px;
+  }
+
+  .bach300-jp24-lessons,
+  .bach300-jp24-previews {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .bach300-jp24-lesson {
+    width: 100%;
+  }
+}
+
+.page-bach300-jp24-mostra .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-jp24-mostra .bach300-child-content {
+  max-width: 1185px;
+}
+
+.bach300-jp24-mostra-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1385 / 262;
+  object-fit: cover;
+}
+
+.bach300-jp24-mostra-top,
+.page-bach300-jp24-mostra .chi-siamo-wrapper {
+  max-width: 932px;
+  margin-inline: auto;
+}
+
+.bach300-jp24-mostra-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.bach300-jp24-mostra-title,
+.bach300-jp24-mostra-subtitle {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-title {
+  font-size: 84px;
+  line-height: 1.15;
+}
+
+.bach300-jp24-mostra-subtitle {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.bach300-jp24-mostra-links {
+  display: grid;
+  grid-template-columns: 436px 467px;
+  gap: 23px;
+  width: max-content;
+  max-width: 100%;
+}
+
+.page-bach300-jp24-mostra .bach300-jp24-link {
+  width: 100%;
+  min-height: 76px;
+  background: #9768e8;
+}
+
+.page-bach300-jp24-mostra .bach300-jp24-link:hover,
+.page-bach300-jp24-mostra .bach300-jp24-link:focus-visible {
+  color: #fff;
+}
+
+.page-bach300-jp24-mostra .bach300-jp24-link__inner {
+  min-height: 76px;
+  gap: 23px;
+}
+
+.bach300-jp24-mostra-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 284px);
+  gap: 40px;
+  justify-content: start;
+  width: max-content;
+  max-width: 100%;
+}
+
+.bach300-jp24-mostra-card {
+  display: block;
+  padding: 2px;
+  box-sizing: border-box;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-card:hover,
+.bach300-jp24-mostra-card:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.page-bach300-jp24-mostra .chi-siamo-wrapper {
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra .chi-siamo-title {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+  text-align: right;
+  color: #000;
+}
+
+.bach300-jp24-mostra-section__body,
+.bach300-jp24-mostra-presentations {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-section__body {
+  gap: 2rem;
+}
+
+.bach300-jp24-mostra-presentations {
+  gap: 2rem;
+}
+
+.bach300-jp24-mostra-intro,
+.bach300-jp24-mostra-presentation__venue,
+.bach300-jp24-mostra-presentation__date,
+.bach300-jp24-mostra-presentation__headline,
+.bach300-jp24-mostra-presentation__detail {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  color: #000;
+}
+
+.bach300-jp24-mostra-intro,
+.bach300-jp24-mostra-presentation__venue,
+.bach300-jp24-mostra-presentation__date,
+.bach300-jp24-mostra-presentation__headline {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.bach300-jp24-mostra-presentation {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.bach300-jp24-mostra-presentation__detail {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+@media (max-width: 1100px) {
+  .bach300-jp24-mostra-top,
+  .page-bach300-jp24-mostra .chi-siamo-wrapper {
+    max-width: 100%;
+  }
+
+  .bach300-jp24-mostra-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .bach300-jp24-mostra-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-bach300-jp24-mostra .bach300-child-banner {
+    margin-bottom: 2rem;
+  }
+
+  .bach300-jp24-mostra-title {
+    font-size: 52px;
+  }
+
+  .bach300-jp24-mostra-subtitle {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-links {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .page-bach300-jp24-mostra .bach300-jp24-link__label {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .bach300-jp24-mostra-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .page-bach300-jp24-mostra .chi-siamo-title {
+    text-align: left;
+  }
+
+  .bach300-jp24-mostra-intro,
+  .bach300-jp24-mostra-presentation__venue,
+  .bach300-jp24-mostra-presentation__date,
+  .bach300-jp24-mostra-presentation__headline {
+    font-size: 24px;
+  }
+
+  .bach300-jp24-mostra-presentation__detail {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+.bach300-jp24-mostra-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.page-bach300-jp24-mostra-subpage .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-jp24-mostra-subpage .bach300-child-content {
+  max-width: 1185px;
+}
+
+.bach300-jp24-mostra-subpage-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1385 / 262;
+  object-fit: cover;
+}
+
+.bach300-jp24-mostra-subpage__content {
+  max-width: 932px;
+  margin-inline: auto;
+}
+
+.bach300-jp24-mostra-subpage__back {
+  display: inline-flex;
+  margin-bottom: 2rem;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #000;
+  text-decoration: none;
+}
+
+.bach300-jp24-mostra-subpage__back:hover,
+.bach300-jp24-mostra-subpage__back:focus-visible {
+  color: #000;
+  text-decoration: underline;
+}
+
+.bach300-jp24-mostra-subpage__title,
+.bach300-jp24-mostra-subpage__paragraph,
+.bach300-jp24-mostra-introduzione__credits-title,
+.bach300-jp24-mostra-introduzione__credit,
+.bach300-jp24-mostra-subpage__closing-note {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-subpage__title {
+  margin-bottom: 1.5rem;
+  font-size: 84px;
+  line-height: 1.15;
+}
+
+.bach300-jp24-mostra-subpage__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.bach300-jp24-mostra-subpage__paragraph,
+.bach300-jp24-mostra-introduzione__credits-title,
+.bach300-jp24-mostra-introduzione__credit,
+.bach300-jp24-mostra-subpage__closing-note {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.bach300-jp24-mostra-subpage__paragraph em,
+.bach300-jp24-mostra-subpage__closing-note em {
+  font-style: italic;
+}
+
+.bach300-jp24-mostra-introduzione__credits {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.bach300-jp24-mostra-introduzione__credits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (max-width: 1100px) {
+  .bach300-jp24-mostra-subpage__content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-bach300-jp24-mostra-subpage .bach300-child-banner {
+    margin-bottom: 2rem;
+  }
+
+  .bach300-jp24-mostra-subpage__back {
+    margin-bottom: 1.5rem;
+    font-size: 20px;
+  }
+
+  .bach300-jp24-mostra-subpage__title {
+    font-size: 52px;
+  }
+
+  .bach300-jp24-mostra-subpage__paragraph,
+  .bach300-jp24-mostra-introduzione__credits-title,
+  .bach300-jp24-mostra-introduzione__credit,
+  .bach300-jp24-mostra-subpage__closing-note {
+    font-size: 24px;
   }
 }
