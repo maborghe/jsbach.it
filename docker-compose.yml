@@ -13,6 +13,7 @@ services:
       WORDPRESS_DB_NAME: wordpress
     volumes:
       - ./wordpress_data:/var/www/html
+      - ../Libri.csv:/var/www/Libri.csv:ro
     depends_on:
       - db
 

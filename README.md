@@ -35,3 +35,8 @@ Leave this running while you work; the build updates automatically on each file 
 | `src/<block-name>/` | Block source files (JS, SCSS, PHP) |
 | `build/<block-name>/` | Compiled output (committed to git) |
 | `jsbach_it.php` | Plugin entry point — registers blocks |
+
+## Bibliografia import
+
+The `jsbach_it` plugin owns the WordPress SQL table for `/bibliografia`.
+Docker mounts the Wix export from `../Libri.csv` to `/var/www/Libri.csv`; on activation or first request the plugin imports it into the prefix-aware `jsbach_bibliografia` table and re-imports when the CSV hash changes.

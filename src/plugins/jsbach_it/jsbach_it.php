@@ -4,12 +4,24 @@
  * Author: Matteo Borghesi
  */
 
+define( 'JSBACH_IT_PLUGIN_FILE', __FILE__ );
+define( 'JSBACH_IT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
+define( 'JSBACH_IT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
+
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/bibliografia.php';
+
 add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
     register_block_type( __DIR__ . '/build/caffe-episode' );
     register_block_type( __DIR__ . '/build/side-heading' );
     register_block_type( __DIR__ . '/build/site-nav' );
 });
+
+register_activation_hook( __FILE__, 'jsbach_it_activate' );
+
+function jsbach_it_activate() {
+    jsbach_it_bibliografia_activate();
+}
 
 
 add_action( 'enqueue_block_editor_assets', function () {
