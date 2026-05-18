@@ -1665,12 +1665,875 @@ p {
 }
 
 /* =============================================
+   JP24 Mostra / Librettista page
+   ============================================= */
+.page-bach300-jp24-mostra-librettista .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-librettista__lead,
+.bach300-jp24-mostra-librettista__reference {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-librettista__lead {
+  margin-bottom: 1.5rem;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.page-bach300-jp24-mostra-librettista .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-librettista .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.bach300-jp24-mostra-librettista__example {
+  width: min(559px, 100%);
+  margin: 0 auto;
+}
+
+.bach300-jp24-mostra-librettista__example-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-librettista__example-button:hover,
+.bach300-jp24-mostra-librettista__example-button:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-librettista__example-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-librettista__example-eye {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.bach300-jp24-mostra-librettista__example-eye svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.bach300-jp24-mostra-librettista__reference {
+  max-width: none;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.bach300-jp24-mostra-librettista__reference a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.bach300-jp24-mostra-librettista__dialog {
+  width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  background: #ebe7dd;
+  color: #000;
+}
+
+.bach300-jp24-mostra-librettista__dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.bach300-jp24-mostra-librettista__dialog-inner {
+  padding: 1rem 1rem 1.25rem;
+}
+
+.bach300-jp24-mostra-librettista__dialog-close-form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.bach300-jp24-mostra-librettista__dialog-close {
+  border: 0;
+  background: transparent;
+  color: #55150e;
+  cursor: pointer;
+  font-size: 2.2rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.bach300-jp24-mostra-librettista__dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-librettista__lead {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-librettista__reference {
+    font-size: 20px;
+  }
+
+  .bach300-jp24-mostra-librettista__example-eye {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 48px;
+    height: 48px;
+  }
+
+  .bach300-jp24-mostra-librettista__example-eye svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .bach300-jp24-mostra-librettista__dialog-inner {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .bach300-jp24-mostra-librettista__dialog-image {
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* =============================================
+   JP24 Mostra / Cantore page
+   ============================================= */
+.page-bach300-jp24-mostra-cantore .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-cantore__lead,
+.bach300-jp24-mostra-cantore__reference {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-cantore__lead {
+  margin-bottom: 1.5rem;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.page-bach300-jp24-mostra-cantore .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-cantore .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.bach300-jp24-mostra-cantore__example {
+  width: min(559px, 100%);
+  margin: 0 auto;
+}
+
+.bach300-jp24-mostra-cantore__example-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-cantore__example-button:hover,
+.bach300-jp24-mostra-cantore__example-button:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-cantore__example-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-cantore__example-eye {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.bach300-jp24-mostra-cantore__example-eye svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.bach300-jp24-mostra-cantore__reference {
+  max-width: none;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.bach300-jp24-mostra-cantore__reference a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.bach300-jp24-mostra-cantore__dialog {
+  width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  background: #ebe7dd;
+  color: #000;
+}
+
+.bach300-jp24-mostra-cantore__dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.bach300-jp24-mostra-cantore__dialog-inner {
+  padding: 1rem 1rem 1.25rem;
+}
+
+.bach300-jp24-mostra-cantore__dialog-close-form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.bach300-jp24-mostra-cantore__dialog-close {
+  border: 0;
+  background: transparent;
+  color: #55150e;
+  cursor: pointer;
+  font-size: 2.2rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.bach300-jp24-mostra-cantore__dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-cantore__lead {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-cantore__reference {
+    font-size: 20px;
+  }
+
+  .bach300-jp24-mostra-cantore__example-eye {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 48px;
+    height: 48px;
+  }
+
+  .bach300-jp24-mostra-cantore__example-eye svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .bach300-jp24-mostra-cantore__dialog-inner {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .bach300-jp24-mostra-cantore__dialog-image {
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* =============================================
+   JP24 Mostra / Allievo page
+   ============================================= */
+.page-bach300-jp24-mostra-allievo .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-bach300-jp24-mostra-allievo .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-allievo .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.page-bach300-jp24-mostra-allievo .bach300-jp24-mostra-subpage__title {
+  margin-bottom: 2rem;
+}
+
+.bach300-jp24-mostra-allievo__highlight {
+  color: #bd50d7;
+}
+
+.bach300-jp24-mostra-allievo__example {
+  width: min(559px, 100%);
+  margin: 0 auto;
+}
+
+.bach300-jp24-mostra-allievo__example-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-allievo__example-button:hover,
+.bach300-jp24-mostra-allievo__example-button:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-allievo__example-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-allievo__example-eye {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.bach300-jp24-mostra-allievo__example-eye svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.bach300-jp24-mostra-allievo__dialog {
+  width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  background: #ebe7dd;
+  color: #000;
+}
+
+.bach300-jp24-mostra-allievo__dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.bach300-jp24-mostra-allievo__dialog-inner {
+  padding: 1rem 1rem 1.25rem;
+}
+
+.bach300-jp24-mostra-allievo__dialog-close-form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.bach300-jp24-mostra-allievo__dialog-close {
+  border: 0;
+  background: transparent;
+  color: #55150e;
+  cursor: pointer;
+  font-size: 2.2rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.bach300-jp24-mostra-allievo__dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-allievo__example-eye {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 48px;
+    height: 48px;
+  }
+
+  .bach300-jp24-mostra-allievo__example-eye svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .bach300-jp24-mostra-allievo__dialog-inner {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .bach300-jp24-mostra-allievo__dialog-image {
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* =============================================
+   JP24 Mostra / Liutaio page
+   ============================================= */
+.page-bach300-jp24-mostra-liutaio .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-liutaio__lead,
+.bach300-jp24-mostra-liutaio__caption {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-liutaio__lead {
+  margin-bottom: 1.5rem;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.page-bach300-jp24-mostra-liutaio .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-liutaio .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.bach300-jp24-mostra-liutaio__illustration {
+  width: min(411px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bach300-jp24-mostra-liutaio__illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-liutaio__caption {
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.bach300-jp24-mostra-liutaio__example {
+  width: min(559px, 100%);
+  margin: 0 auto;
+}
+
+.bach300-jp24-mostra-liutaio__example-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-liutaio__example-button:hover,
+.bach300-jp24-mostra-liutaio__example-button:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-liutaio__example-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-liutaio__example-eye {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.bach300-jp24-mostra-liutaio__example-eye svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.bach300-jp24-mostra-liutaio__dialog {
+  width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  background: #ebe7dd;
+  color: #000;
+}
+
+.bach300-jp24-mostra-liutaio__dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.bach300-jp24-mostra-liutaio__dialog-inner {
+  padding: 1rem 1rem 1.25rem;
+}
+
+.bach300-jp24-mostra-liutaio__dialog-close-form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.bach300-jp24-mostra-liutaio__dialog-close {
+  border: 0;
+  background: transparent;
+  color: #55150e;
+  cursor: pointer;
+  font-size: 2.2rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.bach300-jp24-mostra-liutaio__dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-liutaio__lead {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-liutaio__caption {
+    font-size: 17px;
+  }
+
+  .bach300-jp24-mostra-liutaio__example-eye {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 48px;
+    height: 48px;
+  }
+
+  .bach300-jp24-mostra-liutaio__example-eye svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .bach300-jp24-mostra-liutaio__dialog-inner {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .bach300-jp24-mostra-liutaio__dialog-image {
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* =============================================
+   JP24 Mostra / Pastore page
+   ============================================= */
+.page-bach300-jp24-mostra-pastore .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-pastore__lead {
+  margin: 0 0 1.5rem;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #000;
+}
+
+.page-bach300-jp24-mostra-pastore .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-pastore .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.bach300-jp24-mostra-pastore__highlight {
+  color: #bd50d7;
+}
+
+.bach300-jp24-mostra-pastore__example {
+  width: min(559px, 100%);
+  margin: 0 auto;
+}
+
+.bach300-jp24-mostra-pastore__example-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-jp24-mostra-pastore__example-button:hover,
+.bach300-jp24-mostra-pastore__example-button:focus-visible {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.bach300-jp24-mostra-pastore__example-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-pastore__example-eye {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.bach300-jp24-mostra-pastore__example-eye svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.bach300-jp24-mostra-pastore__dialog {
+  width: min(1240px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  background: #ebe7dd;
+  color: #000;
+}
+
+.bach300-jp24-mostra-pastore__dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.bach300-jp24-mostra-pastore__dialog-inner {
+  padding: 1rem 1rem 1.25rem;
+}
+
+.bach300-jp24-mostra-pastore__dialog-close-form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.bach300-jp24-mostra-pastore__dialog-close {
+  border: 0;
+  background: transparent;
+  color: #55150e;
+  cursor: pointer;
+  font-size: 2.2rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.bach300-jp24-mostra-pastore__dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-pastore__lead {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-pastore__example-eye {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 48px;
+    height: 48px;
+  }
+
+  .bach300-jp24-mostra-pastore__example-eye svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .bach300-jp24-mostra-pastore__dialog-inner {
+    padding: 0.75rem 0.75rem 1rem;
+  }
+
+  .bach300-jp24-mostra-pastore__dialog-image {
+    max-height: calc(100vh - 6rem);
+  }
+}
+
+/* =============================================
+   JP24 Mostra / Musicologa page
+   ============================================= */
+.page-bach300-jp24-mostra-musicologa .bach300-jp24-mostra-subpage__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.bach300-jp24-mostra-musicologa__lead,
+.bach300-jp24-mostra-musicologa__caption {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.bach300-jp24-mostra-musicologa__lead {
+  margin-bottom: 1.5rem;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.page-bach300-jp24-mostra-musicologa .bach300-jp24-mostra-subpage__body {
+  gap: 1.5rem;
+  margin-bottom: 0;
+}
+
+.page-bach300-jp24-mostra-musicologa .bach300-jp24-mostra-subpage__paragraph {
+  max-width: none;
+}
+
+.page-bach300-jp24-mostra-musicologa .bach300-jp24-mostra-subpage__paragraph a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.bach300-jp24-mostra-musicologa__figure {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bach300-jp24-mostra-musicologa__figure--wide {
+  width: min(600px, 100%);
+}
+
+.bach300-jp24-mostra-musicologa__figure--narrow {
+  width: min(444px, 100%);
+}
+
+.bach300-jp24-mostra-musicologa__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bach300-jp24-mostra-musicologa__caption {
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+@media (max-width: 760px) {
+  .bach300-jp24-mostra-musicologa__lead {
+    font-size: 30px;
+  }
+
+  .bach300-jp24-mostra-musicologa__caption {
+    font-size: 17px;
+  }
+}
+
+/* =============================================
    Bibliografia page
    ============================================= */
 .page-bibliografia {
+  --bibliografia-rail-width: 861px;
+  --bibliografia-rail-shift: 61px;
+  --bibliografia-red: #eb5757;
+  --bibliografia-olive: #545504;
   max-width: 1185px;
   margin-inline: auto;
-  padding: 4.5rem 1rem 5rem;
+  padding: 274px 1rem 5rem;
   color: #000;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
 }
@@ -1683,10 +2546,12 @@ p {
 }
 
 .bibliografia-intro {
-  max-width: 920px;
-  margin: 0 auto 3rem;
+  width: min(var(--bibliografia-rail-width), 100%);
+  margin: 0 auto 36px;
+  transform: translateX(var(--bibliografia-rail-shift));
+  color: var(--bibliografia-red);
   font-size: 30px;
-  line-height: 1.4;
+  line-height: 1.8;
 }
 
 .bibliografia-intro a {
@@ -1697,16 +2562,18 @@ p {
 .bibliografia-form,
 .bibliografia-results,
 .bibliografia-pagination {
-  width: min(861px, 100%);
+  width: min(var(--bibliografia-rail-width), 100%);
   margin-inline: auto;
+  transform: translateX(var(--bibliografia-rail-shift));
 }
 
 .bibliografia-fields {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 72px;
-  row-gap: 26px;
+  grid-template-columns: 236px 236px 236px;
+  column-gap: 73px;
+  row-gap: 27px;
   align-items: end;
+  padding-left: 4px;
 }
 
 .bibliografia-field {
@@ -1715,27 +2582,57 @@ p {
 
 .bibliografia-field--title {
   grid-column: 1 / -1;
+  width: var(--bibliografia-rail-width);
+  margin-left: -4px;
+}
+
+.bibliografia-fields > :nth-child(2) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.bibliografia-fields > :nth-child(3) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.bibliografia-fields > :nth-child(4) {
+  grid-column: 3;
+  grid-row: 2;
 }
 
 .bibliografia-field--years {
   grid-column: 1 / 3;
+  grid-row: 3;
   border: 0;
-  margin: 0;
+  margin: 8px 0 0;
   padding: 0;
+}
+
+.bibliografia-fields > :nth-child(6) {
+  grid-column: 3;
+  grid-row: 3;
+  margin-top: 8px;
 }
 
 .bibliografia-label,
 .bibliografia-sort-label {
   display: block;
-  margin: 0 0 0.45rem;
+  margin: 0 0 15px;
   font-family: inherit;
-  font-size: 30px;
+  color: var(--bibliografia-olive);
+  font-size: 20px;
   font-weight: 400;
-  line-height: 1.25;
+  line-height: 1.35;
+}
+
+.bibliografia-field--years > .bibliografia-label {
+  padding: 0;
 }
 
 .bibliografia-control {
   width: 100%;
+  height: 46px;
   min-height: 46px;
   border: 1px solid #919191;
   border-radius: 0;
@@ -1743,24 +2640,35 @@ p {
   color: #000;
   font-family: inherit;
   font-size: 28px;
-  line-height: 1.35;
-  padding: 0 0.45rem;
+  line-height: 1.4;
+  padding: 0 18px;
 }
 
 .bibliografia-control[type="search"] {
+  height: 47px;
   min-height: 47px;
+  padding-left: 14px;
 }
 
 .bibliografia-years {
   display: grid;
-  grid-template-columns: auto minmax(140px, 180px) auto minmax(140px, 180px);
-  gap: 0.55rem 1rem;
+  grid-template-columns: 40px 180px 42px 40px 180px;
+  column-gap: 17px;
   align-items: center;
 }
 
 .bibliografia-years label {
-  font-size: 30px;
-  line-height: 1.25;
+  color: var(--bibliografia-olive);
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.bibliografia-years label[for="bibliografia_anno_a"] {
+  grid-column: 4;
+}
+
+#bibliografia_anno_a {
+  grid-column: 5;
 }
 
 .bibliografia-actions {
@@ -1778,7 +2686,15 @@ p {
   color: #fff;
   cursor: pointer;
   font-family: inherit;
-  font-size: 28px;
+  font-size: 0;
+  line-height: 1;
+}
+
+.bibliografia-submit::after {
+  content: "Cerca";
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
   line-height: 1;
 }
 
@@ -1789,56 +2705,75 @@ p {
 
 .bibliografia-summary-sort {
   display: grid;
-  grid-template-columns: 1fr auto;
-  column-gap: 1rem;
-  align-items: end;
-  margin-top: 3rem;
+  grid-template-columns: 1fr;
+  margin-top: 42px;
 }
 
 .bibliografia-result-count {
-  margin: 0;
+  margin: 0 0 21px;
   font-family: inherit;
-  font-size: 34px;
+  font-size: 30px;
   font-weight: 400;
-  line-height: 1.25;
+  line-height: 1.333;
 }
 
 .bibliografia-sort {
   display: grid;
-  grid-template-columns: 194px 236px;
-  gap: 0.7rem 1rem;
-  align-items: end;
+  grid-template-columns: 203px 194px 236px;
+  column-gap: 16px;
+  align-items: start;
 }
 
 .bibliografia-sort-label {
-  grid-column: 1 / -1;
+  grid-column: 1;
+  grid-row: 1;
   margin-bottom: 0;
+  font-size: 30px;
+  line-height: 1.333;
+}
+
+.bibliografia-sort .bibliografia-control {
+  height: 44px;
+  min-height: 44px;
+}
+
+.bibliografia-sort .bibliografia-control:nth-of-type(1) {
+  grid-column: 2;
+}
+
+.bibliografia-sort .bibliografia-control:nth-of-type(2) {
+  grid-column: 3;
 }
 
 .bibliografia-results {
-  margin-top: 2.5rem;
+  margin-top: 74px;
 }
 
 .bibliografia-item {
-  margin-bottom: 2rem;
+  margin-bottom: 42px;
+  color: var(--bibliografia-red);
 }
 
 .bibliografia-item__title {
-  margin: 0 0 0.3rem;
+  margin: 0 0 15px;
   font-family: inherit;
-  font-size: 30px;
-  font-weight: 400;
-  line-height: 1.25;
+  color: inherit;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .bibliografia-item__line {
-  font-size: 24px;
-  line-height: 1.35;
+  color: inherit;
+  font-size: 30px;
+  line-height: 1.8;
 }
 
 .bibliografia-empty {
   width: min(861px, 100%);
   margin: 2rem auto 0;
+  transform: translateX(var(--bibliografia-rail-shift));
   font-size: 30px;
   line-height: 1.4;
 }
@@ -1867,7 +2802,7 @@ p {
   border: 1px solid #919191;
   color: #000;
   font-family: inherit;
-  font-size: 22px;
+  font-size: 18px;
   text-decoration: none;
 }
 
@@ -1877,14 +2812,33 @@ p {
 }
 
 @media (max-width: 900px) {
+  .page-bibliografia {
+    --bibliografia-rail-shift: 0;
+    padding-top: 4rem;
+  }
+
   .bibliografia-fields,
-  .bibliografia-summary-sort,
   .bibliografia-sort {
     grid-template-columns: 1fr;
   }
 
+  .bibliografia-intro,
+  .bibliografia-form,
+  .bibliografia-results,
+  .bibliografia-pagination,
+  .bibliografia-empty {
+    transform: none;
+  }
+
+  .bibliografia-intro {
+    width: min(861px, 100%);
+  }
+
+  .bibliografia-fields > :nth-child(n),
   .bibliografia-field--years {
     grid-column: auto;
+    grid-row: auto;
+    margin-top: 0;
   }
 
   .bibliografia-years {
@@ -1897,5 +2851,9 @@ p {
 
   .bibliografia-submit {
     width: 100%;
+  }
+
+  .bibliografia-sort .bibliografia-control:nth-of-type(n) {
+    grid-column: auto;
   }
 }

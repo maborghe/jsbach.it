@@ -45,13 +45,40 @@ wordpress_data/wp-content/plugins/*
 !wordpress_data/wp-content/plugins/table-libri/
 !wordpress_data/wp-content/plugins/parole/
 
-# Track localized media for the AM25 Bach300 port only
+# Track localized media for selected Bach300 ports
 !wordpress_data/wp-content/uploads/
 wordpress_data/wp-content/uploads/*
 !wordpress_data/wp-content/uploads/bach300/
 wordpress_data/wp-content/uploads/bach300/*
 !wordpress_data/wp-content/uploads/bach300/am25/
 !wordpress_data/wp-content/uploads/bach300/am25/**
+!wordpress_data/wp-content/uploads/bach300/jp24/
+wordpress_data/wp-content/uploads/bach300/jp24/*
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/
+wordpress_data/wp-content/uploads/bach300/jp24/mostra/*
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/jp24-banner.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/librettista.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/librettista-example-1.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/librettista-example-2.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/isabella-van-elferen-recht-bitter-und-doch-suesse.pdf
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/cantore.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/cantore-figure-01.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/cantore-figure-02.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/allievo.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/allievo-figure-01.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/allievo-figure-02.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/liutaio.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/liutaio-figure-01.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/liutaio-figure-02.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/liutaio-figure-03.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/pastore.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/pastore-figure-01.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/pastore-figure-02.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/musicologa.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/musicologa-figure-01.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/musicologa-figure-02.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/musicologa-figure-03.png
+!wordpress_data/wp-content/uploads/bach300/jp24/mostra/musicologa-figure-04.png
 
 # node_modules inside plugins (never track)
 wordpress_data/wp-content/plugins/**/node_modules/

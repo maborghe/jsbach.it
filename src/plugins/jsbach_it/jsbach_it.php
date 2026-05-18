@@ -9,6 +9,7 @@ define( 'JSBACH_IT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'JSBACH_IT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/bibliografia.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/bach300-pages.php';
 
 add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
@@ -21,6 +22,7 @@ register_activation_hook( __FILE__, 'jsbach_it_activate' );
 
 function jsbach_it_activate() {
     jsbach_it_bibliografia_activate();
+    jsbach_it_bach300_pages_activate();
 }
 
 
