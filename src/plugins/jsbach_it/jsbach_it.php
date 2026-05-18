@@ -12,6 +12,8 @@ require_once JSBACH_IT_PLUGIN_DIR . 'includes/bibliografia.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/bach300-pages.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/organisocietari-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/associarsi-page.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/regolamenti-page.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/patrocini-page.php';
 
 add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
@@ -27,6 +29,8 @@ function jsbach_it_activate() {
     jsbach_it_bach300_pages_activate();
     jsbach_it_organisocietari_page_activate();
     jsbach_it_associarsi_page_activate();
+    jsbach_it_regolamenti_page_activate();
+    jsbach_it_patrocini_page_activate();
 }
 
 

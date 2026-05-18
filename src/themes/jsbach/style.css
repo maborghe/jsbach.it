@@ -3470,3 +3470,456 @@ p {
     width: 100%;
   }
 }
+
+/* =============================================
+   Regolamenti page
+   ============================================= */
+.page-regolamenti {
+  --regolamenti-page-width: 1185px;
+  --regolamenti-content-width: 980px;
+  --regolamenti-content-shift: 95px;
+  --regolamenti-title-shift: -172px;
+  --regolamenti-heading-shift: -102px;
+  --regolamenti-nav-shift: -305px;
+  max-width: var(--regolamenti-page-width);
+  margin-inline: auto;
+  padding: 50px 1rem 5rem;
+  color: #1b1b1b;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+}
+
+.page-regolamenti p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-family: inherit;
+}
+
+.page-regolamenti .wp-block-post-title {
+  width: min(var(--regolamenti-content-width), 100%);
+  margin: 0 auto 56px;
+  left: 0;
+  transform: translateX(calc(var(--regolamenti-content-shift) + var(--regolamenti-title-shift)));
+}
+
+.regolamenti-nav,
+.regolamenti-intro,
+.regolamenti-section__body {
+  width: min(var(--regolamenti-content-width), 100%);
+  margin-inline: auto;
+  transform: translateX(var(--regolamenti-content-shift));
+}
+
+.regolamenti-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 58px;
+  transform: translateX(calc(var(--regolamenti-content-shift) + var(--regolamenti-nav-shift)));
+}
+
+.regolamenti-nav__link {
+  color: #000;
+  font-size: 30px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.regolamenti-nav__link:hover,
+.regolamenti-nav__link:focus-visible {
+  color: #000;
+  text-decoration: underline;
+}
+
+.regolamenti-intro {
+  margin-bottom: 76px;
+}
+
+.regolamenti-intro p {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.regolamenti-section {
+  margin: 0 0 88px;
+  scroll-margin-top: 2rem;
+}
+
+.regolamenti-section:last-child {
+  margin-bottom: 0;
+}
+
+.regolamenti-section__title {
+  width: min(var(--regolamenti-content-width), 100%);
+  margin: 0 auto 36px;
+  transform: translateX(calc(var(--regolamenti-content-shift) + var(--regolamenti-heading-shift)));
+  color: #1b1b1b;
+  font-family: inherit;
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.regolamenti-section__body {
+  color: inherit;
+}
+
+.regolamenti-section--statuto .regolamenti-section__body {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.regolamenti-section--regolamento .regolamenti-section__body {
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+.regolamenti-section__paragraph,
+.regolamenti-section__subheading {
+  color: inherit;
+  font-family: inherit;
+}
+
+.regolamenti-section__paragraph {
+  margin: 0 0 18px;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.regolamenti-section__paragraph--compact {
+  margin-bottom: 12px;
+}
+
+.regolamenti-section__subheading {
+  margin: 0 0 18px;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.regolamenti-section__paragraph:last-child,
+.regolamenti-section__subheading:last-child {
+  margin-bottom: 0;
+}
+
+.regolamenti-section__paragraph a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 1180px) {
+  .page-regolamenti {
+    --regolamenti-content-shift: 0px;
+    padding-top: 4rem;
+  }
+
+  .page-regolamenti .wp-block-post-title,
+  .regolamenti-nav,
+  .regolamenti-section__title {
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-regolamenti {
+    padding-top: 3rem;
+  }
+
+  .page-regolamenti .wp-block-post-title {
+    width: 100%;
+    font-size: clamp(3rem, 12vw, 5.25rem);
+  }
+
+  .regolamenti-nav {
+    margin-bottom: 42px;
+  }
+
+  .regolamenti-nav__link,
+  .regolamenti-intro p,
+  .regolamenti-section__paragraph {
+    font-size: 24px;
+    line-height: 1.45;
+  }
+
+  .regolamenti-section__title,
+  .regolamenti-section__subheading {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .regolamenti-section--regolamento .regolamenti-section__body {
+    font-size: 24px;
+  }
+}
+
+/* =============================================
+   Patrocini page
+   ============================================= */
+.page-patrocini {
+  --patrocini-page-width: 1185px;
+  --patrocini-title-width: 831px;
+  --patrocini-title-shift: -137px;
+  --patrocini-intro-width: 831px;
+  --patrocini-intro-shift: -137px;
+  --patrocini-section-width: 911px;
+  --patrocini-section-shift: 113px;
+  --patrocini-olive: #545504;
+  --patrocini-red: #eb5757;
+  max-width: var(--patrocini-page-width);
+  margin-inline: auto;
+  padding: 50px 1rem 5rem;
+  color: #000;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+}
+
+.page-patrocini p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-family: inherit;
+}
+
+.page-patrocini .patrocini-page-title {
+  width: min(var(--patrocini-title-width), 100%);
+  margin: 0 auto 52px;
+  left: 0;
+  transform: translateX(var(--patrocini-title-shift));
+  color: #000;
+  font-style: normal;
+}
+
+.patrocini-intro {
+  width: min(var(--patrocini-intro-width), 100%);
+  margin: 0 auto 145px;
+  transform: translateX(var(--patrocini-intro-shift));
+}
+
+.patrocini-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  color: var(--patrocini-olive);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.patrocini-nav__link,
+.patrocini-nav__link:hover,
+.patrocini-nav__link:focus-visible {
+  color: inherit;
+  text-decoration: none;
+}
+
+.patrocini-nav__separator {
+  margin: 0 0.4rem;
+}
+
+.patrocini-intro__text {
+  margin-top: 9px;
+  color: #000;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.patrocini-intro__text a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.patrocini-section {
+  width: min(var(--patrocini-section-width), 100%);
+  margin: 0 auto 116px;
+  transform: translateX(var(--patrocini-section-shift));
+  scroll-margin-top: 2rem;
+}
+
+.patrocini-section:last-child {
+  margin-bottom: 0;
+}
+
+.patrocini-section__title {
+  width: min(891px, 100%);
+  margin: 0 0 44px;
+  transform: translateX(-20px);
+  color: #000;
+  font-family: inherit;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.patrocini-section__title span {
+  display: block;
+}
+
+.patrocini-grid {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.patrocini-grid--libri,
+.patrocini-grid--dischi,
+.patrocini-grid--edizioni {
+  column-count: 3;
+  column-gap: 73px;
+}
+
+.patrocini-item {
+  break-inside: avoid;
+  margin: 0 0 54px;
+}
+
+.patrocini-item__image-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.patrocini-item__image-link:hover,
+.patrocini-item__image-link:focus-visible {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.patrocini-item__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.patrocini-grid--libri .patrocini-item__image,
+.patrocini-grid--edizioni .patrocini-item__image {
+  aspect-ratio: 254 / 364;
+}
+
+.patrocini-grid--dischi .patrocini-item__image {
+  aspect-ratio: 1 / 1;
+}
+
+.patrocini-item__body {
+  margin-top: 13px;
+}
+
+.patrocini-item__description {
+  color: #000;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.3333333333;
+}
+
+.patrocini-item__line {
+  display: block;
+}
+
+.patrocini-item__cta {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--patrocini-red);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.patrocini-item__cta:hover,
+.patrocini-item__cta:focus-visible {
+  color: var(--patrocini-red);
+  text-decoration: underline;
+}
+
+.patrocini-item__cta--text {
+  cursor: default;
+}
+
+.patrocini-item__cta--text:hover,
+.patrocini-item__cta--text:focus-visible {
+  text-decoration: none;
+}
+
+@media (max-width: 1180px) {
+  .page-patrocini {
+    --patrocini-title-shift: 0px;
+    --patrocini-intro-shift: 0px;
+    --patrocini-section-shift: 0px;
+    padding-top: 4rem;
+  }
+
+  .page-patrocini .patrocini-page-title {
+    transform: none;
+  }
+
+  .patrocini-intro,
+  .patrocini-section,
+  .patrocini-section__title {
+    transform: none;
+  }
+
+  .patrocini-grid--libri,
+  .patrocini-grid--dischi,
+  .patrocini-grid--edizioni {
+    column-gap: 2rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .patrocini-grid--libri,
+  .patrocini-grid--dischi,
+  .patrocini-grid--edizioni {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-patrocini {
+    padding-top: 3rem;
+  }
+
+  .page-patrocini .patrocini-page-title {
+    width: 100%;
+    font-size: clamp(3rem, 12vw, 5.25rem);
+  }
+
+  .patrocini-intro {
+    margin-bottom: 64px;
+  }
+
+  .patrocini-nav,
+  .patrocini-intro__text,
+  .patrocini-item__description,
+  .patrocini-item__cta {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  .patrocini-section {
+    margin-bottom: 72px;
+  }
+
+  .patrocini-section__title {
+    margin-bottom: 32px;
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .patrocini-grid--libri,
+  .patrocini-grid--dischi,
+  .patrocini-grid--edizioni {
+    column-count: 1;
+    column-gap: 0;
+  }
+
+  .patrocini-item {
+    margin-bottom: 42px;
+  }
+}
