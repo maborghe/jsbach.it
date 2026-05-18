@@ -2857,3 +2857,305 @@ p {
     grid-column: auto;
   }
 }
+
+/* =============================================
+   Organi societari page
+   ============================================= */
+.page-organisocietari {
+  --organisocietari-page-width: 1185px;
+  --organisocietari-rail-width: 920px;
+  --organisocietari-rail-shift: 73px;
+  max-width: var(--organisocietari-page-width);
+  margin-inline: auto;
+  padding: 50px 1rem 5rem;
+  color: #000;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+}
+
+.page-organisocietari p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-family: inherit;
+}
+
+.page-organisocietari .wp-block-post-title {
+  width: min(var(--organisocietari-rail-width), 100%);
+  margin: 0 auto 47px;
+}
+
+.organisocietari-intro,
+.organisocietari-grid,
+.organisocietari-staff-list {
+  width: min(var(--organisocietari-rail-width), 100%);
+  margin-inline: auto;
+  transform: translateX(var(--organisocietari-rail-shift));
+}
+
+.organisocietari-intro {
+  margin-bottom: 64px;
+}
+
+.organisocietari-intro p,
+.organisocietari-staff-list {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.organisocietari-section {
+  margin: 0;
+}
+
+.organisocietari-section--honorary {
+  margin-bottom: 52px;
+}
+
+.organisocietari-section--board {
+  margin-bottom: 73px;
+}
+
+.organisocietari-section--responsabili {
+  margin-bottom: 55px;
+}
+
+.organisocietari-section-title {
+  width: min(var(--organisocietari-rail-width), 100%);
+  margin: 0 auto 43px;
+  transform: translateX(-30px);
+  font-family: inherit;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.375;
+}
+
+.organisocietari-section--staff .organisocietari-section-title {
+  margin-bottom: 25px;
+}
+
+.organisocietari-grid {
+  display: grid;
+  padding: 0;
+  list-style: none;
+}
+
+.organisocietari-grid__item {
+  margin: 0;
+}
+
+.organisocietari-grid--honorary {
+  grid-template-columns: repeat(2, 406px);
+  column-gap: 43px;
+  row-gap: 2rem;
+}
+
+.organisocietari-grid--board {
+  grid-template-columns: repeat(2, 422px);
+  column-gap: 29px;
+  row-gap: 111px;
+}
+
+.organisocietari-grid--responsabili {
+  grid-template-columns: 487px;
+}
+
+.organisocietari-card {
+  display: grid;
+  align-items: start;
+}
+
+.organisocietari-card__image {
+  display: block;
+  height: auto;
+}
+
+.organisocietari-card__body {
+  display: flex;
+  flex-direction: column;
+}
+
+.organisocietari-card__name,
+.organisocietari-card__role {
+  margin: 0;
+  color: #000;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.organisocietari-card--honorary {
+  grid-template-columns: 172px minmax(0, 1fr);
+  column-gap: 27px;
+  width: 406px;
+}
+
+.organisocietari-card--honorary .organisocietari-card__image {
+  width: 172px;
+}
+
+.organisocietari-card--honorary .organisocietari-card__body {
+  padding-top: 0;
+}
+
+.organisocietari-card--honorary .organisocietari-card__name {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.organisocietari-card--honorary .organisocietari-card__role {
+  margin-top: 27px;
+  font-size: 25px;
+  line-height: 1.36;
+}
+
+.organisocietari-card--board {
+  grid-template-columns: 172px minmax(0, 1fr);
+  column-gap: 25px;
+  width: 422px;
+}
+
+.organisocietari-card--board .organisocietari-card__image {
+  width: 172px;
+}
+
+.organisocietari-card--board .organisocietari-card__body {
+  padding-top: 9px;
+}
+
+.organisocietari-card--responsabile {
+  grid-template-columns: 177px minmax(0, 1fr);
+  column-gap: 20px;
+  width: 487px;
+}
+
+.organisocietari-card--responsabile .organisocietari-card__image {
+  width: 177px;
+}
+
+.organisocietari-card--responsabile .organisocietari-card__body {
+  padding-top: 1px;
+}
+
+.organisocietari-card--board .organisocietari-card__name,
+.organisocietari-card--board .organisocietari-card__role,
+.organisocietari-card--responsabile .organisocietari-card__name,
+.organisocietari-card--responsabile .organisocietari-card__role {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.organisocietari-card--board .organisocietari-card__role,
+.organisocietari-card--responsabile .organisocietari-card__role {
+  margin-top: 12px;
+}
+
+.organisocietari-card__cta {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  padding: 17px 27px 16px;
+  background: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.organisocietari-card__cta:hover,
+.organisocietari-card__cta:focus-visible {
+  background: #591b14;
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+  .page-organisocietari {
+    --organisocietari-rail-shift: 0px;
+    padding-top: 4rem;
+  }
+
+  .page-organisocietari .wp-block-post-title {
+    left: 0;
+  }
+
+  .organisocietari-section-title {
+    transform: none;
+  }
+
+  .organisocietari-grid--honorary,
+  .organisocietari-grid--board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+    row-gap: 3rem;
+  }
+
+  .organisocietari-grid--responsabili {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .organisocietari-card--honorary,
+  .organisocietari-card--board,
+  .organisocietari-card--responsabile {
+    width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-organisocietari {
+    padding-top: 3rem;
+  }
+
+  .page-organisocietari .wp-block-post-title {
+    width: 100%;
+    font-size: clamp(3rem, 12vw, 5.25rem);
+  }
+
+  .organisocietari-intro p,
+  .organisocietari-staff-list {
+    font-size: 24px;
+    line-height: 1.6;
+  }
+
+  .organisocietari-section-title {
+    font-size: 34px;
+    line-height: 1.3;
+  }
+
+  .organisocietari-grid--honorary,
+  .organisocietari-grid--board {
+    grid-template-columns: 1fr;
+  }
+
+  .organisocietari-card--honorary,
+  .organisocietari-card--board,
+  .organisocietari-card--responsabile {
+    grid-template-columns: 1fr;
+    row-gap: 1.25rem;
+  }
+
+  .organisocietari-card__body {
+    padding-top: 0;
+  }
+
+  .organisocietari-card--honorary .organisocietari-card__name,
+  .organisocietari-card--honorary .organisocietari-card__role,
+  .organisocietari-card--board .organisocietari-card__name,
+  .organisocietari-card--board .organisocietari-card__role,
+  .organisocietari-card--responsabile .organisocietari-card__name,
+  .organisocietari-card--responsabile .organisocietari-card__role {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .organisocietari-card--honorary .organisocietari-card__role,
+  .organisocietari-card--board .organisocietari-card__role,
+  .organisocietari-card--responsabile .organisocietari-card__role {
+    margin-top: 0.5rem;
+  }
+
+  .organisocietari-card__cta {
+    margin-top: 1.25rem;
+  }
+}

@@ -48,6 +48,11 @@ wordpress_data/wp-content/plugins/*
 # Track localized media for selected Bach300 ports
 !wordpress_data/wp-content/uploads/
 wordpress_data/wp-content/uploads/*
+!wordpress_data/wp-content/uploads/2026/
+wordpress_data/wp-content/uploads/2026/*
+!wordpress_data/wp-content/uploads/2026/05/
+wordpress_data/wp-content/uploads/2026/05/*
+!wordpress_data/wp-content/uploads/2026/05/organisocietari-*.avif
 !wordpress_data/wp-content/uploads/bach300/
 wordpress_data/wp-content/uploads/bach300/*
 !wordpress_data/wp-content/uploads/bach300/am25/
