@@ -3159,3 +3159,314 @@ p {
     margin-top: 1.25rem;
   }
 }
+
+/* =============================================
+   Associarsi page
+   ============================================= */
+.page-associarsi {
+  --associarsi-page-width: 1185px;
+  --associarsi-rail-width: 920px;
+  --associarsi-rail-shift: 58px;
+  --associarsi-accent: #ff4040;
+  --associarsi-accent-dark: #d63131;
+  --associarsi-surface: #f4ede5;
+  --associarsi-border: #dfd3c9;
+  max-width: var(--associarsi-page-width);
+  margin-inline: auto;
+  padding: 64px 1rem 5rem;
+  color: #000;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+}
+
+.page-associarsi p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-family: inherit;
+}
+
+.page-associarsi .wp-block-post-title {
+  width: min(var(--associarsi-rail-width), 100%);
+  margin: 0 auto 42px;
+}
+
+.associarsi-intro,
+.associarsi-actions,
+.associarsi-section {
+  width: min(var(--associarsi-rail-width), 100%);
+  margin-inline: auto;
+  transform: translateX(var(--associarsi-rail-shift));
+}
+
+.associarsi-intro {
+  margin-bottom: 48px;
+}
+
+.associarsi-intro p {
+  font-size: 30px;
+  line-height: 1.7;
+}
+
+.associarsi-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 29px;
+  margin-bottom: 72px;
+}
+
+.associarsi-action-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 295px;
+  padding: 30px 32px 32px;
+  background: var(--associarsi-surface);
+  border: 1px solid var(--associarsi-border);
+  box-sizing: border-box;
+}
+
+.associarsi-action-card__eyebrow,
+.associarsi-action-card__text {
+  margin: 0;
+  font-family: inherit;
+  color: #000;
+}
+
+.associarsi-action-card__eyebrow {
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.associarsi-action-card__text {
+  margin-top: 14px;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.28;
+}
+
+.associarsi-action-card__link,
+.associarsi-payment-card__button {
+  display: inline-flex;
+  width: fit-content;
+  min-width: 220px;
+  min-height: 53px;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  padding: 0 24px;
+  border: 1px solid #fff;
+  background: var(--associarsi-accent);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+.associarsi-action-card__link:hover,
+.associarsi-action-card__link:focus-visible,
+.associarsi-payment-card__button:hover,
+.associarsi-payment-card__button:focus-visible {
+  background: var(--associarsi-accent-dark);
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.associarsi-section {
+  margin-bottom: 72px;
+}
+
+.associarsi-section:last-child {
+  margin-bottom: 0;
+}
+
+.associarsi-section-title,
+.associarsi-member-card__title,
+.associarsi-payment-card__title {
+  margin: 0;
+  font-family: inherit;
+  color: #000;
+  font-weight: 400;
+}
+
+.associarsi-section-title {
+  margin-bottom: 31px;
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.associarsi-member-grid,
+.associarsi-payment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 29px;
+}
+
+.associarsi-member-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 152px;
+  padding: 0 0 20px;
+  border-bottom: 1px solid var(--associarsi-border);
+}
+
+.associarsi-member-card__title,
+.associarsi-payment-card__title {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.associarsi-member-card__description,
+.associarsi-members__note,
+.associarsi-payment-card__body p {
+  font-size: 28px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.associarsi-members__note {
+  margin-top: 30px;
+}
+
+.associarsi-fees__table-wrap {
+  overflow-x: auto;
+}
+
+.associarsi-fees__table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.associarsi-fees__table th,
+.associarsi-fees__table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--associarsi-border);
+  font-size: 28px;
+  line-height: 1.4;
+  text-align: left;
+  vertical-align: top;
+  color: #000;
+}
+
+.associarsi-fees__table thead th {
+  color: var(--associarsi-accent);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.associarsi-fees__table tbody th {
+  width: 31%;
+  font-weight: 400;
+}
+
+.associarsi-fees__table tbody tr:nth-child(odd) {
+  background: rgba(244, 237, 229, 0.6);
+}
+
+.associarsi-fees__table tbody tr:last-child th,
+.associarsi-fees__table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.associarsi-payment-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 280px;
+  padding: 30px 32px 32px;
+  background: #fff;
+  border: 1px solid var(--associarsi-border);
+  box-sizing: border-box;
+}
+
+.associarsi-payment-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.associarsi-payment-card__body a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.associarsi-payment-card__body strong {
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .page-associarsi {
+    --associarsi-rail-shift: 0px;
+    padding-top: 4rem;
+  }
+
+  .page-associarsi .wp-block-post-title {
+    left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-associarsi {
+    padding-top: 3rem;
+  }
+
+  .page-associarsi .wp-block-post-title {
+    width: 100%;
+    font-size: clamp(3rem, 12vw, 5.25rem);
+  }
+
+  .associarsi-actions,
+  .associarsi-member-grid,
+  .associarsi-payment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .associarsi-intro,
+  .associarsi-actions,
+  .associarsi-section {
+    transform: none;
+  }
+
+  .associarsi-intro {
+    margin-bottom: 36px;
+  }
+
+  .associarsi-intro p,
+  .associarsi-member-card__description,
+  .associarsi-members__note,
+  .associarsi-payment-card__body p,
+  .associarsi-fees__table th,
+  .associarsi-fees__table td {
+    font-size: 24px;
+    line-height: 1.45;
+  }
+
+  .associarsi-action-card,
+  .associarsi-payment-card {
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .associarsi-action-card__eyebrow,
+  .associarsi-fees__table thead th {
+    font-size: 20px;
+  }
+
+  .associarsi-action-card__text,
+  .associarsi-section-title,
+  .associarsi-member-card__title,
+  .associarsi-payment-card__title {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .associarsi-action-card__link,
+  .associarsi-payment-card__button {
+    width: 100%;
+  }
+}
