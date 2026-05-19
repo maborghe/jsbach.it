@@ -8,6 +8,7 @@ define( 'JSBACH_IT_PLUGIN_FILE', __FILE__ );
 define( 'JSBACH_IT_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'JSBACH_IT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/collection-pages.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/bibliografia.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/concerti.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/bach300-pages.php';
@@ -17,6 +18,7 @@ require_once JSBACH_IT_PLUGIN_DIR . 'includes/regolamenti-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/patrocini-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/risorse-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/ies23-page.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/parole.php';
 
 add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
@@ -37,6 +39,7 @@ function jsbach_it_activate() {
     jsbach_it_patrocini_page_activate();
     jsbach_it_risorse_page_activate();
     jsbach_it_ies23_page_activate();
+    jsbach_it_parole_activate();
 }
 
 
