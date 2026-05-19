@@ -57,6 +57,8 @@ wordpress_data/wp-content/uploads/2026/05/*
 wordpress_data/wp-content/uploads/bach300/*
 !wordpress_data/wp-content/uploads/bach300/am25/
 !wordpress_data/wp-content/uploads/bach300/am25/**
+!wordpress_data/wp-content/uploads/bach300/ies23/
+!wordpress_data/wp-content/uploads/bach300/ies23/**
 !wordpress_data/wp-content/uploads/patrocini/
 !wordpress_data/wp-content/uploads/patrocini/**
 !wordpress_data/wp-content/uploads/bach300/jp24/

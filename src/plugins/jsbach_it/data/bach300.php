@@ -23,9 +23,9 @@ return [
         'alt'   => 'Cantate Universali 2026',
     ],
     [
-        'image' => '/wp-content/uploads/2026/04/ies23-card.avif',
+        'image' => '/wp-content/uploads/bach300/ies23/ies23-card.png',
         'link'  => '/ies23',
-        'alt'   => 'Incontri e Scambi 2023',
+        'alt'   => 'I&amp;S23 - Invenzioni &amp; Sinfonie 2023',
     ],
     [
         'image' => '/wp-content/uploads/2026/04/jp24-card.avif',

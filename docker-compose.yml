@@ -14,6 +14,7 @@ services:
     volumes:
       - ./wordpress_data:/var/www/html
       - ../Libri.csv:/var/www/Libri.csv:ro
+      - ${HOME}/Downloads/Concerti.csv:/var/www/Concerti.csv:ro
     depends_on:
       - db
 
