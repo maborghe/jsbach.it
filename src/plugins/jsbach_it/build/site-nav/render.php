@@ -51,9 +51,38 @@ $menu = [
 	],
 ];
 
-$home = home_url();
+$home               = home_url();
+$nav_id             = wp_unique_id( 'jsbach-site-nav-' );
+$drawer_id          = $nav_id . '-drawer';
+$mobile_accent_icon = content_url( 'uploads/2026/02/punto-colorato.avif' );
 ?>
-<nav class="jsbach-site-nav" aria-label="<?php esc_attr_e( 'Navigazione principale', 'jsbach' ); ?>">
+<nav
+	class="jsbach-site-nav"
+	data-jsbach-site-nav
+	aria-label="<?php esc_attr_e( 'Navigazione principale', 'jsbach' ); ?>"
+>
+	<div class="jsbach-site-nav__mobile-bar">
+		<button
+			type="button"
+			class="jsbach-nav-toggle"
+			aria-expanded="false"
+			aria-controls="<?php echo esc_attr( $drawer_id ); ?>"
+			aria-label="<?php esc_attr_e( 'Apri menu di navigazione', 'jsbach' ); ?>"
+			data-open-label="<?php echo esc_attr__( 'Apri menu di navigazione', 'jsbach' ); ?>"
+			data-close-label="<?php echo esc_attr__( 'Chiudi menu di navigazione', 'jsbach' ); ?>"
+		>
+			<span class="jsbach-nav-toggle__icon" aria-hidden="true">
+				<span></span>
+				<span></span>
+				<span></span>
+			</span>
+		</button>
+
+		<span class="jsbach-nav-mobile-accent" aria-hidden="true">
+			<img src="<?php echo esc_url( $mobile_accent_icon ); ?>" alt="" />
+		</span>
+	</div>
+
 	<ul class="jsbach-nav-list" role="menubar">
 		<?php foreach ( $menu as $item ) :
 			$has_sub = ! empty( $item['submenu'] );
@@ -92,4 +121,84 @@ $home = home_url();
 		</li>
 		<?php endforeach; ?>
 	</ul>
+
+	<div
+		class="jsbach-nav-drawer"
+		id="<?php echo esc_attr( $drawer_id ); ?>"
+		aria-hidden="true"
+		inert
+	>
+		<button
+			type="button"
+			class="jsbach-nav-drawer__backdrop"
+			data-jsbach-nav-backdrop
+			tabindex="-1"
+			aria-hidden="true"
+		></button>
+
+		<div
+			class="jsbach-nav-drawer__panel"
+			role="dialog"
+			aria-modal="true"
+			aria-label="<?php esc_attr_e( 'Menu di navigazione', 'jsbach' ); ?>"
+		>
+			<div class="jsbach-nav-drawer__header">
+				<span class="jsbach-nav-drawer__accent" aria-hidden="true">
+					<img src="<?php echo esc_url( $mobile_accent_icon ); ?>" alt="" />
+				</span>
+
+				<button
+					type="button"
+					class="jsbach-nav-drawer__close"
+					data-jsbach-nav-close
+					aria-label="<?php esc_attr_e( 'Chiudi menu di navigazione', 'jsbach' ); ?>"
+				>
+					<span class="jsbach-nav-drawer__close-icon" aria-hidden="true"></span>
+				</button>
+			</div>
+
+			<ul class="jsbach-nav-mobile-list">
+				<?php foreach ( $menu as $index => $item ) :
+					$has_sub    = ! empty( $item['submenu'] );
+					$submenu_id = $nav_id . '-mobile-submenu-' . $index;
+				?>
+				<li class="jsbach-nav-mobile-item<?php echo $has_sub ? ' has-submenu' : ''; ?>">
+					<div class="jsbach-nav-mobile-row">
+						<a
+							class="jsbach-nav-mobile-link"
+							href="<?php echo esc_url( $home . $item['url'] ); ?>"
+						><?php echo esc_html( $item['label'] ); ?></a>
+
+						<?php if ( $has_sub ) : ?>
+						<button
+							type="button"
+							class="jsbach-nav-mobile-toggle"
+							aria-expanded="false"
+							aria-controls="<?php echo esc_attr( $submenu_id ); ?>"
+							aria-label="<?php echo esc_attr( sprintf( __( 'Apri sottomenu %s', 'jsbach' ), $item['label'] ) ); ?>"
+							data-open-label="<?php echo esc_attr( sprintf( __( 'Apri sottomenu %s', 'jsbach' ), $item['label'] ) ); ?>"
+							data-close-label="<?php echo esc_attr( sprintf( __( 'Chiudi sottomenu %s', 'jsbach' ), $item['label'] ) ); ?>"
+						>
+							<span class="jsbach-nav-mobile-toggle-icon" aria-hidden="true"></span>
+						</button>
+						<?php endif; ?>
+					</div>
+
+					<?php if ( $has_sub ) : ?>
+					<ul class="jsbach-nav-mobile-submenu" id="<?php echo esc_attr( $submenu_id ); ?>" hidden>
+						<?php foreach ( $item['submenu'] as $sub ) : ?>
+						<li>
+							<a
+								class="jsbach-nav-mobile-submenu-link"
+								href="<?php echo esc_url( $home . $sub['url'] ); ?>"
+							><?php echo esc_html( $sub['label'] ); ?></a>
+						</li>
+						<?php endforeach; ?>
+					</ul>
+					<?php endif; ?>
+				</li>
+				<?php endforeach; ?>
+			</ul>
+		</div>
+	</div>
 </nav>

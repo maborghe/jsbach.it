@@ -70,7 +70,7 @@ $render_button = static function( array $button ) : void {
         </section>
 
         <section class="chi-siamo-wrapper bach300-jp24-mostra-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['presentations']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['presentations']['title'] ); ?></h2>
 
             <div class="chi-siamo-text bach300-jp24-mostra-section__body">
                 <p class="bach300-jp24-mostra-intro"><?php echo esc_html( $data['presentations']['intro'] ); ?></p>

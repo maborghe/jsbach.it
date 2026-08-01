@@ -48,7 +48,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-cu26.php';
 
         <?php foreach ( $data['sections'] as $section ) : ?>
             <section class="chi-siamo-wrapper bach300-cu26-section">
-                <p class="chi-siamo-title"><?php echo esc_html( $section['title'] ); ?></p>
+                <h2 class="chi-siamo-title"><?php echo esc_html( $section['title'] ); ?></h2>
                 <div class="chi-siamo-text">
                     <div class="bach300-cu26-tiles">
                         <?php foreach ( $section['items'] as $item ) : ?>

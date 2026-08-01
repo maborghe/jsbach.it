@@ -26,7 +26,7 @@ $yt_url    = isset( $attributes['youtubeUrl'] ) ? $attributes['youtubeUrl'] : ''
     </a>
     <?php endif; ?>
     <div class="caffe-episode-info">
-        <h3 class="caffe-episode-title"><?php echo esc_html( $title ); ?></h3>
+        <h2 class="caffe-episode-title"><?php echo esc_html( $title ); ?></h2>
         <?php if ( $subtitle ) : ?>
         <p class="caffe-episode-subtitle"><?php echo esc_html( $subtitle ); ?></p>
         <?php endif; ?>

@@ -54,7 +54,7 @@ $render_button = static function( array $button, string $extra_classes = '' ) : 
         <?php endif; ?>
 
         <section class="chi-siamo-wrapper bach300-jp24-section" id="jp24-mostra">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['mostra']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['mostra']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-jp24-section__body">
                 <?php foreach ( $data['mostra']['paragraphs'] as $paragraph ) : ?>
                     <p><?php echo wp_kses_post( $paragraph ); ?></p>
@@ -65,7 +65,7 @@ $render_button = static function( array $button, string $extra_classes = '' ) : 
         </section>
 
         <section class="chi-siamo-wrapper bach300-jp24-section" id="jp24-convegni">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['convegni']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['convegni']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-jp24-section__body">
                 <div class="bach300-jp24-conferences">
                     <?php foreach ( $data['convegni']['events'] as $event ) : ?>
@@ -111,7 +111,7 @@ $render_button = static function( array $button, string $extra_classes = '' ) : 
         </section>
 
         <section class="chi-siamo-wrapper bach300-jp24-section" id="jp24-pacchetto-didattico">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['didattico']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['didattico']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-jp24-section__body">
                 <?php foreach ( $data['didattico']['paragraphs'] as $paragraph ) : ?>
                     <p><?php echo esc_html( $paragraph ); ?></p>
@@ -164,7 +164,7 @@ $render_button = static function( array $button, string $extra_classes = '' ) : 
         </section>
 
         <section class="chi-siamo-wrapper bach300-jp24-section" id="jp24-iniziative">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-jp24-section__body">
                 <?php foreach ( $data['initiatives']['intro'] as $paragraph ) : ?>
                     <p><?php echo wp_kses_post( $paragraph ); ?></p>

@@ -26,7 +26,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
         </section>
 
         <section class="chi-siamo-wrapper ies23-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['cta']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['cta']['title'] ); ?></h2>
             <div class="chi-siamo-text ies23-section__body">
                 <p><?php echo wp_kses_post( $data['cta']['body'] ); ?></p>
 
@@ -46,7 +46,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
         </section>
 
         <section class="chi-siamo-wrapper ies23-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['rubriche']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['rubriche']['title'] ); ?></h2>
             <div class="chi-siamo-text ies23-section__body">
                 <p><?php echo wp_kses_post( $data['rubriche']['intro'] ); ?></p>
 
@@ -66,7 +66,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
         </section>
 
         <section class="chi-siamo-wrapper ies23-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['interviews']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['interviews']['title'] ); ?></h2>
             <div class="chi-siamo-text ies23-section__body">
                 <p><?php echo wp_kses_post( $data['interviews']['intro'] ); ?></p>
 
@@ -97,7 +97,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
         </section>
 
         <section class="chi-siamo-wrapper ies23-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['arte']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['arte']['title'] ); ?></h2>
             <div class="chi-siamo-text ies23-section__body">
                 <p><?php echo wp_kses_post( $data['arte']['intro'] ); ?></p>
 
@@ -113,7 +113,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
         </section>
 
         <section class="chi-siamo-wrapper ies23-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></h2>
             <div class="chi-siamo-text ies23-section__body">
                 <p><?php echo wp_kses_post( $data['initiatives']['intro'] ); ?></p>
 

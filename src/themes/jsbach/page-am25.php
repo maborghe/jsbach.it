@@ -28,7 +28,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-am25.php';
         </section>
 
         <section class="chi-siamo-wrapper bach300-am25-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['video']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['video']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-am25-section__body">
                 <p><?php echo wp_kses_post( $data['video']['intro'] ); ?></p>
 
@@ -48,7 +48,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-am25.php';
         </section>
 
         <section class="chi-siamo-wrapper bach300-am25-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['rubriche']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['rubriche']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-am25-section__body">
                 <p><?php echo wp_kses_post( $data['rubriche']['intro'] ); ?></p>
 
@@ -68,7 +68,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-am25.php';
         </section>
 
         <section class="chi-siamo-wrapper bach300-am25-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['studies']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['studies']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-am25-section__body">
                 <p><?php echo wp_kses_post( $data['studies']['intro'] ); ?></p>
 
@@ -96,7 +96,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-am25.php';
         </section>
 
         <section class="chi-siamo-wrapper bach300-am25-section">
-            <p class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></p>
+            <h2 class="chi-siamo-title"><?php echo esc_html( $data['initiatives']['title'] ); ?></h2>
             <div class="chi-siamo-text bach300-am25-section__body">
                 <div class="bach300-am25-initiatives">
                     <?php foreach ( $data['initiatives']['items'] as $item ) : ?>

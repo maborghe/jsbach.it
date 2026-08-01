@@ -450,6 +450,8 @@ function jsbach_it_bibliografia_render_page() {
 
     ?>
     <main class="wp-site-blocks page-bibliografia">
+        <h1 class="wp-block-post-title bibliografia-page-title"><?php echo esc_html( get_the_title() ); ?></h1>
+
         <p class="bibliografia-intro">
             Per segnalare pubblicazioni mancanti vi preghiamo di scrivere a
             <a href="mailto:ricerca@jsbach.it">ricerca@jsbach.it</a> . Grazie!
@@ -460,7 +462,7 @@ function jsbach_it_bibliografia_render_page() {
 
             <div class="bibliografia-fields">
                 <div class="bibliografia-field bibliografia-field--title">
-                    <label class="bibliografia-label" for="bibliografia_titolo">Titolo</label>
+                    <label class="bibliografia-label" for="bibliografia_titolo"><span role="heading" aria-level="3">Titolo</span></label>
                     <input
                         class="bibliografia-control"
                         type="search"
@@ -478,7 +480,7 @@ function jsbach_it_bibliografia_render_page() {
                 ?>
 
                 <fieldset class="bibliografia-field bibliografia-field--years">
-                    <legend class="bibliografia-label">Anno di pubblicazione</legend>
+                    <legend class="bibliografia-label"><span role="heading" aria-level="3">Anno di pubblicazione</span></legend>
                     <div class="bibliografia-years">
                         <label for="bibliografia_anno_da">dal:</label>
                         <?php jsbach_it_bibliografia_render_year_select( 'bibliografia_anno_da', $options['years'], $state['anno_da'] ); ?>
@@ -497,7 +499,7 @@ function jsbach_it_bibliografia_render_page() {
             <div class="bibliografia-summary-sort">
                 <h2 class="bibliografia-result-count"><?php echo esc_html( jsbach_it_bibliografia_result_count_label( $query['total'] ) ); ?></h2>
                 <div class="bibliografia-sort">
-                    <label class="bibliografia-sort-label" for="bibliografia_sort">Ordina per:</label>
+                    <label class="bibliografia-sort-label" for="bibliografia_sort"><span role="heading" aria-level="3">Ordina per:</span></label>
                     <?php jsbach_it_bibliografia_render_plain_select( 'bibliografia_sort', $options['sorts'], $state['sort'], true ); ?>
                     <?php jsbach_it_bibliografia_render_plain_select( 'bibliografia_direction', $options['directions'], $state['direction'], true ); ?>
                 </div>
@@ -732,7 +734,7 @@ function jsbach_it_bibliografia_where_clause( array $state ) {
 function jsbach_it_bibliografia_render_select( $name, $label, array $options, $selected ) {
     ?>
     <div class="bibliografia-field">
-        <label class="bibliografia-label" for="<?php echo esc_attr( $name ); ?>"><?php echo esc_html( $label ); ?></label>
+        <label class="bibliografia-label" for="<?php echo esc_attr( $name ); ?>"><span role="heading" aria-level="3"><?php echo esc_html( $label ); ?></span></label>
         <?php jsbach_it_bibliografia_render_plain_select( $name, $options, $selected ); ?>
     </div>
     <?php
