@@ -128,35 +128,12 @@ $mobile_accent_icon = content_url( 'uploads/2026/02/punto-colorato.avif' );
 		aria-hidden="true"
 		inert
 	>
-		<button
-			type="button"
-			class="jsbach-nav-drawer__backdrop"
-			data-jsbach-nav-backdrop
-			tabindex="-1"
-			aria-hidden="true"
-		></button>
-
 		<div
 			class="jsbach-nav-drawer__panel"
 			role="dialog"
 			aria-modal="true"
 			aria-label="<?php esc_attr_e( 'Menu di navigazione', 'jsbach' ); ?>"
 		>
-			<div class="jsbach-nav-drawer__header">
-				<span class="jsbach-nav-drawer__accent" aria-hidden="true">
-					<img src="<?php echo esc_url( $mobile_accent_icon ); ?>" alt="" />
-				</span>
-
-				<button
-					type="button"
-					class="jsbach-nav-drawer__close"
-					data-jsbach-nav-close
-					aria-label="<?php esc_attr_e( 'Chiudi menu di navigazione', 'jsbach' ); ?>"
-				>
-					<span class="jsbach-nav-drawer__close-icon" aria-hidden="true"></span>
-				</button>
-			</div>
-
 			<ul class="jsbach-nav-mobile-list">
 				<?php foreach ( $menu as $index => $item ) :
 					$has_sub    = ! empty( $item['submenu'] );

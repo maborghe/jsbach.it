@@ -50,8 +50,6 @@ document.addEventListener( 'DOMContentLoaded', () => {
 		const drawer = nav.querySelector( '.jsbach-nav-drawer' );
 		const drawerPanel = nav.querySelector( '.jsbach-nav-drawer__panel' );
 		const toggle = nav.querySelector( '.jsbach-nav-toggle' );
-		const backdrop = nav.querySelector( '[data-jsbach-nav-backdrop]' );
-		const closeButton = nav.querySelector( '[data-jsbach-nav-close]' );
 		const mobileToggles = nav.querySelectorAll(
 			'.jsbach-nav-mobile-toggle'
 		);
@@ -154,14 +152,6 @@ document.addEventListener( 'DOMContentLoaded', () => {
 			}
 
 			openDrawer();
-		} );
-
-		backdrop?.addEventListener( 'click', () => {
-			closeDrawer( { restoreFocus: false } );
-		} );
-
-		closeButton?.addEventListener( 'click', () => {
-			closeDrawer();
 		} );
 
 		nav

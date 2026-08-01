@@ -151,11 +151,12 @@ body.jsbach-mobile-nav-open {
         justify-content: center;
         margin: 0;
         padding: 0;
+        position: relative;
         width: 48px;
+        z-index: 2;
     }
 
     .jsbach-nav-toggle:focus-visible,
-    .jsbach-nav-drawer__close:focus-visible,
     .jsbach-nav-mobile-toggle:focus-visible {
         outline: 2px solid #fff;
         outline-offset: 4px;
@@ -195,8 +196,7 @@ body.jsbach-mobile-nav-open {
         line-height: 0;
     }
 
-    .jsbach-nav-mobile-accent img,
-    .jsbach-nav-drawer__accent img {
+    .jsbach-nav-mobile-accent img {
         display: block;
         height: 16px;
         object-fit: contain;
@@ -212,102 +212,29 @@ body.jsbach-mobile-nav-open {
         inset: 0;
         pointer-events: none;
         position: fixed;
-    }
-
-    .jsbach-nav-drawer__backdrop {
-        background: rgba(0, 0, 0, 0.45);
-        border: 0;
-        cursor: pointer;
-        inset: 0;
-        opacity: 0;
-        padding: 0;
-        position: absolute;
-        transition: opacity 0.2s ease;
-        width: 100%;
+        z-index: 1;
     }
 
     .jsbach-nav-drawer__panel {
         background: #000;
-        box-shadow: -12px 0 30px rgba(0, 0, 0, 0.35);
+        box-sizing: border-box;
         color: #fff;
         display: flex;
         flex-direction: column;
-        gap: 1.25rem;
-        inset: 0 0 0 auto;
-        max-width: 100%;
+        inset: 0;
+        opacity: 0;
         overflow-y: auto;
-        padding: 1rem 1rem 2rem;
+        padding: 6rem 1.5rem 2rem;
         position: absolute;
-        transform: translateX(100%);
-        transition: transform 0.25s ease;
-        width: min(100vw, 27rem);
+        transition: opacity 0.2s ease;
     }
 
     .jsbach-site-nav.is-enhanced.is-mobile-open .jsbach-nav-drawer {
         pointer-events: auto;
     }
 
-    .jsbach-site-nav.is-enhanced.is-mobile-open .jsbach-nav-drawer__backdrop {
-        opacity: 1;
-    }
-
     .jsbach-site-nav.is-enhanced.is-mobile-open .jsbach-nav-drawer__panel {
-        transform: translateX(0);
-    }
-
-    .jsbach-nav-drawer__header {
-        align-items: center;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-        display: flex;
-        justify-content: space-between;
-        padding-bottom: 0.75rem;
-    }
-
-    .jsbach-nav-drawer__accent {
-        display: inline-flex;
-        line-height: 0;
-    }
-
-    .jsbach-nav-drawer__close {
-        align-items: center;
-        appearance: none;
-        background: transparent;
-        border: 0;
-        color: #fff;
-        cursor: pointer;
-        display: inline-flex;
-        height: 48px;
-        justify-content: center;
-        margin: 0;
-        padding: 0;
-        width: 48px;
-    }
-
-    .jsbach-nav-drawer__close-icon {
-        display: block;
-        height: 24px;
-        position: relative;
-        width: 24px;
-    }
-
-    .jsbach-nav-drawer__close-icon::before,
-    .jsbach-nav-drawer__close-icon::after {
-        background: currentColor;
-        border-radius: 999px;
-        content: "";
-        height: 2px;
-        left: 0;
-        position: absolute;
-        top: 11px;
-        width: 100%;
-    }
-
-    .jsbach-nav-drawer__close-icon::before {
-        transform: rotate(45deg);
-    }
-
-    .jsbach-nav-drawer__close-icon::after {
-        transform: rotate(-45deg);
+        opacity: 1;
     }
 
     .jsbach-nav-mobile-list,
@@ -317,15 +244,12 @@ body.jsbach-mobile-nav-open {
         padding: 0;
     }
 
-    .jsbach-nav-mobile-item {
-        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
     .jsbach-nav-mobile-row {
         align-items: center;
         column-gap: 0.75rem;
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
+        min-height: 8rem;
     }
 
     .jsbach-nav-mobile-link {
@@ -333,7 +257,7 @@ body.jsbach-mobile-nav-open {
         display: block;
         font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
         font-size: clamp(2rem, 7vw, 2.6rem);
-        font-style: italic;
+        font-style: normal;
         font-weight: 400;
         line-height: 1.12;
         padding: 1rem 0 0.95rem;

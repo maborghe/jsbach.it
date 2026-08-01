@@ -78,6 +78,10 @@ p {
   .jsbach-site-header-logo {
     width: min(156px, 42vw);
   }
+
+  body.jsbach-mobile-nav-open .jsbach-site-header-logo {
+    visibility: hidden;
+  }
 }
 
 @media (max-width: 960px) {
