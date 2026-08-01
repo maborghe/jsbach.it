@@ -5131,3 +5131,268 @@ p {
     text-align: left;
   }
 }
+
+/* =============================================
+   Home page
+   ============================================= */
+
+.page-home p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+}
+
+.page-home.wp-site-blocks > * {
+  margin-block: 0;
+}
+
+.home-campaign {
+  position: relative;
+  margin: 0;
+}
+
+.home-campaign__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-campaign__cta {
+  position: absolute;
+  left: 6%;
+  bottom: 12%;
+  display: inline-block;
+  padding: 0.6em 1.8em;
+  background: #570c03;
+  color: #f5f1e4;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 22px;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.home-campaign__cta:hover,
+.home-campaign__cta:focus-visible {
+  opacity: 0.8;
+}
+
+.home-band {
+  position: relative;
+  padding: 4.5rem 2rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.home-band::before,
+.home-band::after {
+  content: "";
+  position: absolute;
+  top: 28px;
+  width: 32px;
+  height: 32px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.home-band::before {
+  left: 28px;
+}
+
+.home-band::after {
+  right: 28px;
+}
+
+.home-band__eyebrow {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-size: 24px;
+  margin-bottom: 1rem;
+}
+
+.home-band__block + .home-band__block {
+  margin-top: 2rem;
+}
+
+.home-band__heading {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5vw, 3.375rem);
+  line-height: 1.2;
+  margin: 0 auto 1rem;
+  max-width: 900px;
+}
+
+.home-band__text {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 22px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.home-band__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.home-band__link {
+  display: inline-block;
+  padding: 0.6em 1.5em;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 20px;
+  transition: opacity 0.2s ease;
+}
+
+.home-band__link:hover,
+.home-band__link:focus-visible {
+  opacity: 0.8;
+}
+
+/* Maroon bands: intro + patrocini/collaborazioni */
+.home-band--maroon {
+  background: #570c03;
+  color: #f2e9dd;
+}
+
+.home-band--maroon::before,
+.home-band--maroon::after {
+  background-image: url(/wp-content/uploads/2026/08/home-symbol-dot.avif);
+}
+
+.home-band--maroon .home-band__link {
+  background: #ff4040;
+  color: #570c03;
+}
+
+.home-intro__title {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-size: 48px;
+  margin-bottom: 0.25rem;
+}
+
+.home-intro__subtitle {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-size: 30px;
+  color: #e4544b;
+  margin-bottom: 1.5rem;
+}
+
+.home-intro__text {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 22px;
+}
+
+/* Yellow bands: interviste + guide all'ascolto */
+.home-band--yellow {
+  background: #e6d017;
+  color: #1b1204;
+}
+
+.home-band--yellow::before,
+.home-band--yellow::after {
+  background-image: url(/wp-content/uploads/2026/08/home-symbol-note.avif);
+}
+
+.home-band--yellow .home-band__link {
+  background: #fddb51;
+  color: #1b1204;
+}
+
+/* Navy band: database */
+.home-band--navy {
+  background: #180f4f;
+  color: #ffffff;
+}
+
+.home-band--navy::before,
+.home-band--navy::after {
+  background-image: url(/wp-content/uploads/2026/08/home-symbol-rest.avif);
+}
+
+.home-band--navy .home-band__heading {
+  color: #4bdb7b;
+}
+
+.home-band--navy .home-band__link {
+  background: #4bdb7b;
+  color: #180f4f;
+}
+
+/* Cream band: newsletter */
+.home-band--cream {
+  background: #f5f1e4;
+  color: #503aa8;
+}
+
+.home-band--cream::before,
+.home-band--cream::after {
+  background-image: url(/wp-content/uploads/2025/10/Diesis-colorato.avif);
+}
+
+.home-newsletter__heading {
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-style: italic;
+  font-size: 32px;
+  margin-bottom: 0.75rem;
+}
+
+.home-newsletter__text {
+  color: #1b1204;
+  font-size: 22px;
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+}
+
+.home-newsletter__cta {
+  display: inline-block;
+  padding: 0.6em 1.8em;
+  border-radius: 999px;
+  background: #503aa8;
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: 20px;
+  transition: opacity 0.2s ease;
+}
+
+.home-newsletter__cta:hover,
+.home-newsletter__cta:focus-visible {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .home-band {
+    padding: 3rem 1.25rem;
+  }
+
+  .home-band__heading {
+    font-size: clamp(1.875rem, 8vw, 2.5rem);
+  }
+
+  .home-band__text,
+  .home-intro__text,
+  .home-newsletter__text {
+    font-size: 19px;
+  }
+
+  .home-campaign__cta {
+    font-size: 18px;
+    padding: 0.5em 1.2em;
+  }
+
+  .home-band::before,
+  .home-band::after {
+    width: 22px;
+    height: 22px;
+  }
+}

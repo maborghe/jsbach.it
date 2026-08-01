@@ -19,6 +19,7 @@ require_once JSBACH_IT_PLUGIN_DIR . 'includes/patrocini-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/risorse-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/ies23-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/parole.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/home-page.php';
 
 add_action( 'init', function () {
     register_block_type( __DIR__ . '/build/titled-paragraph' );
@@ -40,6 +41,7 @@ function jsbach_it_activate() {
     jsbach_it_risorse_page_activate();
     jsbach_it_ies23_page_activate();
     jsbach_it_parole_activate();
+    jsbach_it_home_page_activate();
 }
 
 

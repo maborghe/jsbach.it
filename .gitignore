@@ -53,6 +53,9 @@ wordpress_data/wp-content/uploads/2026/*
 !wordpress_data/wp-content/uploads/2026/05/
 wordpress_data/wp-content/uploads/2026/05/*
 !wordpress_data/wp-content/uploads/2026/05/organisocietari-*.avif
+!wordpress_data/wp-content/uploads/2026/08/
+wordpress_data/wp-content/uploads/2026/08/*
+!wordpress_data/wp-content/uploads/2026/08/home-*.avif
 !wordpress_data/wp-content/uploads/bach300/
 wordpress_data/wp-content/uploads/bach300/*
 !wordpress_data/wp-content/uploads/bach300/am25/
