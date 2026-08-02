@@ -113,11 +113,7 @@ HTML,
                 'alt'    => 'Matteo Borghesi',
                 'width'  => 177,
                 'height' => 184,
-            ],
-            'cta'   => [
-                'label' => 'Contattami!',
-                'url'   => 'mailto:tech@jsbach.it',
-            ],
+            ]
         ],
     ],
     'staff_members'       => [

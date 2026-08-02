@@ -84,6 +84,71 @@ p {
   }
 }
 
+footer p {
+  max-width: none;
+  margin-inline: 0;
+  margin-bottom: 0;
+  font-size: inherit;
+  line-height: 1.5;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+.jsbach-site-footer-social {
+  text-align: right;
+}
+
+.jsbach-site-footer-social-icons {
+  margin-top: 0.75rem;
+}
+
+.jsbach-site-footer-social-icons figure {
+  display: inline-block;
+  margin: 0 0 0 12px;
+}
+
+.jsbach-site-footer-social-icons figure:first-child {
+  margin-left: 0;
+}
+
+.jsbach-site-footer-social-icons img {
+  border-radius: 50%;
+  display: block;
+}
+
+.jsbach-site-footer-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.jsbach-site-footer-heading-icon {
+  width: 20px;
+  height: auto;
+}
+
+.jsbach-site-footer-grow {
+  text-align: right;
+}
+
+.jsbach-site-footer-grow p {
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .jsbach-site-footer-social,
+  .jsbach-site-footer-grow {
+    text-align: left;
+  }
+
+  .jsbach-site-footer-social p,
+  .jsbach-site-footer-grow p {
+    text-align: left !important;
+  }
+}
+
 @media (max-width: 960px) {
   .wp-block-post-title {
     left: 0;
@@ -185,15 +250,6 @@ p {
   max-width: 1136px;
   margin-inline: auto;
   padding: 2rem 1rem;
-}
-
-.caffe-page-title {
-  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
-  font-style: italic;
-  font-weight: 400;
-  font-size: clamp(2rem, 4vw, 3rem);
-  text-align: center;
-  margin-bottom: 3rem;
 }
 
 .caffe-intro {
@@ -2948,14 +3004,6 @@ p {
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
 }
 
-.page-bibliografia .wp-block-post-title.bibliografia-page-title {
-  left: 0;
-  width: min(var(--bibliografia-rail-width), 100%);
-  margin: 0 auto 36px;
-  transform: translateX(var(--bibliografia-rail-shift));
-  color: var(--bibliografia-red);
-}
-
 .page-bibliografia p {
   max-width: none;
   margin-inline: 0;
@@ -3238,11 +3286,6 @@ p {
   .page-bibliografia {
     --bibliografia-rail-shift: 0;
     padding-top: 4rem;
-  }
-
-  .page-bibliografia .wp-block-post-title.bibliografia-page-title {
-    margin-bottom: 1.5rem;
-    transform: none;
   }
 
   .bibliografia-fields,
@@ -3553,17 +3596,11 @@ p {
   font-family: inherit;
 }
 
-.page-organisocietari .wp-block-post-title {
-  width: min(var(--organisocietari-rail-width), 100%);
-  margin: 0 auto 47px;
-}
-
 .organisocietari-intro,
 .organisocietari-grid,
 .organisocietari-staff-list {
   width: min(var(--organisocietari-rail-width), 100%);
   margin-inline: auto;
-  transform: translateX(var(--organisocietari-rail-shift));
 }
 
 .organisocietari-intro {
@@ -3596,8 +3633,9 @@ p {
 .organisocietari-section-title {
   width: min(var(--organisocietari-rail-width), 100%);
   margin: 0 auto 43px;
-  transform: translateX(-30px);
+  transform: translateX(-70px);
   font-family: inherit;
+  font-style: italic;
   font-size: 40px;
   font-weight: 400;
   line-height: 1.375;
@@ -3906,8 +3944,9 @@ p {
 }
 
 .associarsi-action-card__eyebrow {
-  font-size: 24px;
+  font-size: 36px;
   line-height: 1.35;
+  font-style: italic;
 }
 
 .associarsi-action-card__text {
@@ -3930,8 +3969,10 @@ p {
   border: 1px solid #fff;
   background: var(--associarsi-accent);
   color: #fff;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
+  
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
   line-height: 1;
   text-decoration: none;
   transition: background-color 0.2s ease, transform 0.2s ease;
@@ -3961,6 +4002,7 @@ p {
 .associarsi-payment-card__title {
   margin: 0;
   font-family: inherit;
+  font-style: italic;
   color: #000;
   font-weight: 400;
 }
@@ -4341,7 +4383,7 @@ p {
   --patrocini-section-width: 911px;
   --patrocini-section-shift: 113px;
   --patrocini-olive: #545504;
-  --patrocini-red: #eb5757;
+  --patrocini-light-grey: #858585;
   max-width: var(--patrocini-page-width);
   margin-inline: auto;
   padding: 50px 1rem 5rem;
@@ -4356,15 +4398,6 @@ p {
   font-family: inherit;
 }
 
-.page-patrocini .patrocini-page-title {
-  width: min(var(--patrocini-title-width), 100%);
-  margin: 0 auto 52px;
-  left: 0;
-  transform: translateX(var(--patrocini-title-shift));
-  color: #000;
-  font-style: normal;
-}
-
 .patrocini-intro {
   width: min(var(--patrocini-intro-width), 100%);
   margin: 0 auto 145px;
@@ -4376,7 +4409,6 @@ p {
   flex-wrap: wrap;
   align-items: center;
   gap: 0;
-  color: var(--patrocini-olive);
   font-size: 25px;
   font-weight: 400;
   line-height: 1.4;
@@ -4423,6 +4455,7 @@ p {
   transform: translateX(-20px);
   color: #000;
   font-family: inherit;
+  font-style: italic;
   font-size: 40px;
   font-weight: 400;
   line-height: 1.2;
@@ -4441,13 +4474,15 @@ p {
 .patrocini-grid--libri,
 .patrocini-grid--dischi,
 .patrocini-grid--edizioni {
-  column-count: 3;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   column-gap: 73px;
+  row-gap: 54px;
 }
 
 .patrocini-item {
-  break-inside: avoid;
-  margin: 0 0 54px;
+  grid-row: var(--pg-row3, auto);
+  grid-column: var(--pg-col3, auto);
 }
 
 .patrocini-item__image-link {
@@ -4470,6 +4505,8 @@ p {
   width: 100%;
   height: auto;
   object-fit: cover;
+  border: 2px solid black;
+  border-radius: 6px;
 }
 
 .patrocini-grid--libri .patrocini-item__image,
@@ -4499,7 +4536,7 @@ p {
 .patrocini-item__cta {
   display: inline-block;
   margin-top: 4px;
-  color: var(--patrocini-red);
+  color: var(--patrocini-light-grey);
   font-size: 27px;
   font-weight: 400;
   line-height: 1;
@@ -4508,7 +4545,7 @@ p {
 
 .patrocini-item__cta:hover,
 .patrocini-item__cta:focus-visible {
-  color: var(--patrocini-red);
+  color: var(--patrocini-light-grey);
   text-decoration: underline;
 }
 
@@ -4529,10 +4566,6 @@ p {
     padding-top: 4rem;
   }
 
-  .page-patrocini .patrocini-page-title {
-    transform: none;
-  }
-
   .patrocini-intro,
   .patrocini-section,
   .patrocini-section__title {
@@ -4550,18 +4583,18 @@ p {
   .patrocini-grid--libri,
   .patrocini-grid--dischi,
   .patrocini-grid--edizioni {
-    column-count: 2;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .patrocini-item {
+    grid-row: var(--pg-row2, auto);
+    grid-column: var(--pg-col2, auto);
   }
 }
 
 @media (max-width: 760px) {
   .page-patrocini {
     padding-top: 3rem;
-  }
-
-  .page-patrocini .patrocini-page-title {
-    width: 100%;
-    font-size: clamp(3rem, 12vw, 5.25rem);
   }
 
   .patrocini-intro {
@@ -4589,12 +4622,13 @@ p {
   .patrocini-grid--libri,
   .patrocini-grid--dischi,
   .patrocini-grid--edizioni {
-    column-count: 1;
-    column-gap: 0;
+    grid-template-columns: 1fr;
+    row-gap: 42px;
   }
 
   .patrocini-item {
-    margin-bottom: 42px;
+    grid-row: auto;
+    grid-column: auto;
   }
 }
 

@@ -5,6 +5,29 @@ Template Name: Patrocini
 get_header();
 
 $data = require WP_PLUGIN_DIR . '/jsbach_it/data/patrocini.php';
+
+/**
+ * Computes the [row, column] (1-indexed) of the $index-th item in a grid
+ * that fills column by column (matching the order of the data arrays),
+ * balancing item count across columns the same way CSS multi-column
+ * layout does: the first columns get one extra item before the rest.
+ */
+function jsbach_it_patrocini_grid_position( int $index, int $total, int $columns ): array {
+    $rows      = (int) ceil( $total / $columns );
+    $shortfall = $rows * $columns - $total;
+    $full_columns = $columns - $shortfall;
+
+    $remaining = $index;
+    for ( $col = 1; $col <= $columns; $col++ ) {
+        $items_in_col = $col <= $full_columns ? $rows : $rows - 1;
+        if ( $remaining < $items_in_col ) {
+            return [ $remaining + 1, $col ];
+        }
+        $remaining -= $items_in_col;
+    }
+
+    return [ 1, 1 ];
+}
 ?>
 
 <main class="wp-site-blocks page-patrocini">
@@ -44,8 +67,20 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/patrocini.php';
             </h2>
 
             <ul class="patrocini-grid patrocini-grid--<?php echo esc_attr( sanitize_html_class( $section['id'] ) ); ?>">
-                <?php foreach ( $section['items'] as $index => $item ) : ?>
-                    <li class="patrocini-item">
+                <?php
+                $item_count = count( $section['items'] );
+                foreach ( $section['items'] as $index => $item ) :
+                    [ $row3, $col3 ] = jsbach_it_patrocini_grid_position( $index, $item_count, 3 );
+                    [ $row2, $col2 ] = jsbach_it_patrocini_grid_position( $index, $item_count, 2 );
+                    $grid_position_style = sprintf(
+                        '--pg-row3:%1$d;--pg-col3:%2$d;--pg-row2:%3$d;--pg-col2:%4$d;',
+                        $row3,
+                        $col3,
+                        $row2,
+                        $col2
+                    );
+                    ?>
+                    <li class="patrocini-item" style="<?php echo esc_attr( $grid_position_style ); ?>">
                         <a class="patrocini-item__image-link" href="<?php echo esc_url( $item['url'] ); ?>">
                             <img
                                 class="patrocini-item__image"

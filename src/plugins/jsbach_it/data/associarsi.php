@@ -81,16 +81,6 @@ return [
     'payments_title'     => 'Modalità di pagamento',
     'payments'           => [
         [
-            'title'      => 'Paypal',
-            'paragraphs' => [
-                'Pagamento sicuro tramite <a href="https://paypal.me/jsbachit">Paypal</a>.',
-            ],
-            'button'     => [
-                'label' => 'Acquista con PayPal',
-                'url'   => 'https://paypal.me/jsbachit',
-            ],
-        ],
-        [
             'title'      => 'Bonifico bancario',
             'paragraphs' => [
                 'Versamento sul c/c bancario intestato ad "Associazione JSBach.it", presso Crédit Agricole Italia S.P.A., Torino.',
