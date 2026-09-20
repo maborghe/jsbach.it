@@ -263,6 +263,9 @@ footer a {
   text-align: right;
   font-size: 22px;
   line-height: 1.4;
+  /* End-aligned flex: a word wider than the column overflows to the left, not the right */
+  display: flex;
+  justify-content: flex-end;
 }
 
 .chi-siamo-wrapper .chi-siamo-text {
@@ -282,6 +285,7 @@ footer a {
   }
 
   .chi-siamo-wrapper .chi-siamo-title{
+    display: block;
     position: relative;
     top: 0;
     margin: 0 0 1rem;
@@ -323,6 +327,34 @@ footer a {
 
 .page-caffe-con-bach .chi-siamo-text + .chi-siamo-text {
   margin-top: 1.5rem;
+}
+
+/* =============================================
+   Chi siamo page
+   ============================================= */
+.page-chisiamo {
+  max-width: 1136px;
+  margin-inline: auto;
+  padding: 2rem 1rem;
+}
+
+.page-chisiamo .chisiamo-intro {
+  max-width: none;
+  margin: 0 0 3rem;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: var(--wp--preset--font-size--medium);
+  line-height: 1.7;
+}
+
+/* Align the intro with the text column of the sections (label 145px + gap 43px) */
+@media (min-width: 961px) {
+  .page-chisiamo .chisiamo-intro {
+    margin-left: 188px;
+  }
+}
+
+.page-chisiamo .chi-siamo-wrapper {
+  margin-bottom: 2rem;
 }
 
 /* =============================================
