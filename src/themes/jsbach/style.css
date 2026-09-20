@@ -4414,6 +4414,22 @@ footer a {
   text-decoration: underline;
 }
 
+@media (min-width: 1400px) {
+  .regolamenti-nav {
+    position: fixed;
+    top: 60vh;
+    left: 20px;
+    width: auto;
+    margin: 0;
+    transform: none;
+    z-index: 5;
+  }
+
+  .regolamenti-intro {
+    margin-top: 0;
+  }
+}
+
 @media (max-width: 1180px) {
   .page-regolamenti {
     --regolamenti-content-shift: 0px;
