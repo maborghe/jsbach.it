@@ -5174,9 +5174,10 @@ footer a {
    Home page
    ============================================= */
 
-/* <main> sits inside the outer .wp-site-blocks wrapper (header.php), so WP's
-   block gap would add a white stripe between the header and the page content. */
-.wp-site-blocks > main.wp-site-blocks {
+/* <main> and the footer sit inside the outer .wp-site-blocks wrapper (header.php),
+   so WP's block gap would add white stripes between them and their neighbours. */
+.wp-site-blocks > main.wp-site-blocks,
+.wp-site-blocks > footer.wp-block-template-part {
   margin-block-start: 0;
 }
 
