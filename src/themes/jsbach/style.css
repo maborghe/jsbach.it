@@ -4482,8 +4482,10 @@ footer a {
   --patrocini-page-width: 1185px;
   --patrocini-title-width: 831px;
   --patrocini-title-shift: -137px;
-  --patrocini-intro-width: 831px;
-  --patrocini-intro-shift: -137px;
+  --patrocini-intro-width: 891px;
+  --patrocini-intro-shift: 83px;
+  --patrocini-nav-shift: -330px;
+  --patrocini-nav-lift: -46px;
   --patrocini-section-width: 911px;
   --patrocini-section-shift: 113px;
   --patrocini-olive: #545504;
@@ -4506,6 +4508,10 @@ footer a {
   width: min(var(--patrocini-intro-width), 100%);
   margin: 0 auto 145px;
   transform: translateX(var(--patrocini-intro-shift));
+}
+
+.patrocini-nav {
+  transform: translate(var(--patrocini-nav-shift), var(--patrocini-nav-lift));
 }
 
 .patrocini-nav {
@@ -4666,6 +4672,8 @@ footer a {
   .page-patrocini {
     --patrocini-title-shift: 0px;
     --patrocini-intro-shift: 0px;
+    --patrocini-nav-shift: 0px;
+    --patrocini-nav-lift: 0px;
     --patrocini-section-shift: 0px;
     padding-top: 4rem;
   }
