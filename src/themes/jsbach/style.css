@@ -3729,6 +3729,10 @@ footer a {
   margin-bottom: 25px;
 }
 
+.page-organisocietari .organisocietari-staff-list {
+  margin-inline: auto;
+}
+
 .organisocietari-grid {
   display: grid;
   padding: 0;
