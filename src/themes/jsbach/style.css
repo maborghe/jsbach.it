@@ -96,6 +96,53 @@ footer a {
   text-decoration: none;
 }
 
+.jsbach-site-footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 4rem;
+  row-gap: 3rem;
+  width: 100%;
+  max-width: 940px;
+  margin-inline: auto;
+  align-items: start;
+}
+
+.jsbach-site-footer-grid > * {
+  margin: 0;
+  min-width: 0;
+}
+
+.jsbach-site-footer-grid .wp-block-group {
+  gap: 0;
+}
+
+.jsbach-site-footer-grid p {
+  margin-block: 0 !important;
+}
+
+.jsbach-site-footer-address p {
+  line-height: 1.35;
+}
+
+.jsbach-site-footer-contact .wp-block-group p {
+  line-height: 1.5;
+}
+
+.jsbach-site-footer-address,
+.jsbach-site-footer-contact > .wp-block-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.jsbach-site-footer-contact > .wp-block-group {
+  margin-top: 0.5rem;
+}
+
+.jsbach-site-footer-contact > .wp-block-group > * {
+  max-width: none;
+  margin-inline: 0 !important;
+}
+
 .jsbach-site-footer-social {
   text-align: right;
 }
@@ -138,6 +185,11 @@ footer a {
 }
 
 @media (max-width: 960px) {
+  .jsbach-site-footer-grid {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
   .jsbach-site-footer-social,
   .jsbach-site-footer-grow {
     text-align: left;
