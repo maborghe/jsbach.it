@@ -5174,6 +5174,12 @@ footer a {
    Home page
    ============================================= */
 
+/* <main> sits inside the outer .wp-site-blocks wrapper (header.php), so WP's
+   block gap would add a white stripe between the header and the page content. */
+.wp-site-blocks > main.wp-site-blocks {
+  margin-block-start: 0;
+}
+
 .page-home p {
   max-width: none;
   margin-inline: 0;
@@ -5197,7 +5203,7 @@ footer a {
 
 .home-campaign__cta {
   position: absolute;
-  left: 6%;
+  right: 20%;
   bottom: 12%;
   display: inline-block;
   padding: 0.6em 1.8em;
