@@ -403,6 +403,74 @@ footer a {
   flex-direction: column;
 }
 
+.bach300-cbt22-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1813 / 343;
+  object-fit: cover;
+}
+
+.page-bach300-cbt22 .chi-siamo-wrapper {
+  margin-bottom: 3rem;
+}
+
+.page-bach300-cbt22 .chi-siamo-text p {
+  max-width: none;
+  margin-inline: 0;
+}
+
+.bach300-cbt22-intro .chi-siamo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 769px) {
+  .page-bach300-cbt22 .bach300-cbt22-links {
+    grid-template-columns: repeat(3, minmax(0, 241px));
+    column-gap: min(101px, 4vw);
+    width: 100%;
+  }
+
+  .page-bach300-cbt22 .bach300-cbt22-link {
+    width: 100%;
+  }
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link {
+  --cbt22-link-bg: #eb5149;
+  min-height: 87px;
+  border: 0;
+  background: var(--cbt22-link-bg);
+  color: #fff;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link--red {
+  --cbt22-link-bg: #eb5149;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link--blue {
+  --cbt22-link-bg: #2e6aac;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link--green {
+  --cbt22-link-bg: #5cbc39;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link:hover,
+.page-bach300-cbt22 .bach300-cbt22-link:focus-visible {
+  background: color-mix(in srgb, var(--cbt22-link-bg) 80%, #000);
+  color: #fff;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link .bach300-child-link__label {
+  font-style: italic;
+}
+
+.page-bach300-cbt22 .bach300-cbt22-link .bach300-child-link__icon svg {
+  fill: #fff;
+}
+
 .bach300-child-links {
   display: grid;
   grid-template-columns: repeat(2, 241px);

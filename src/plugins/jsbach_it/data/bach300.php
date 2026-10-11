@@ -4,7 +4,7 @@
 return [
     [
         'image' => '/wp-content/uploads/2026/04/cbt22-card.avif',
-        'link'  => '/cbt22',
+        'link'  => '/bach300/cbt22',
         'alt'   => 'Il Clavicembalo Ben Temperato 2022',
     ],
     [

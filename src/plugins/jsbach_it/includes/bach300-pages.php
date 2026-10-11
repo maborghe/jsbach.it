@@ -30,6 +30,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'template' => 'page-bach300.php',
         ],
         [
+            'path'        => 'bach300/cbt22',
+            'title'       => 'CBT22',
+            'template'    => 'page-cbt22.php',
+            'parent_path' => 'bach300',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',
