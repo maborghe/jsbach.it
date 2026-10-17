@@ -36,6 +36,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'parent_path' => 'bach300',
         ],
         [
+            'path'        => 'bach300/cbt22/maratona',
+            'title'       => 'Maratona CBT22',
+            'template'    => 'page-maratona.php',
+            'parent_path' => 'bach300/cbt22',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',

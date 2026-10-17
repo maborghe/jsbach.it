@@ -12,12 +12,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/ies23.php';
     <h1 class="screen-reader-text"><?php echo esc_html( $data['title'] ); ?></h1>
 
     <figure class="ies23-banner">
-        <img
-            src="<?php echo esc_url( $data['banner']['src'] ); ?>"
-            alt="<?php echo esc_attr( $data['banner']['alt'] ); ?>"
-            loading="eager"
-            decoding="async"
-        >
+        <?php jsbach_banner_picture( $data['banner'] ); ?>
     </figure>
 
     <div class="ies23-content">

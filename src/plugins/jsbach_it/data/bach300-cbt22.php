@@ -4,6 +4,7 @@ return [
     'title'  => 'CBT22',
     'banner' => [
         'src' => '/wp-content/uploads/bach300/cbt22/cbt22-banner.jpg',
+        'src_mobile' => '/wp-content/uploads/bach300/cbt22/cbt22-banner-mobile.webp',
         'alt' => 'CBT 1722-2022: trecento anni del Clavicembalo ben temperato',
     ],
     'intro'  => [

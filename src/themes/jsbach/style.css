@@ -471,6 +471,164 @@ footer a {
   fill: #fff;
 }
 
+/* Maratona CBT22 */
+.page-bach300-cbt22-maratona .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-cbt22-maratona .bach300-child-content {
+  max-width: 1185px;
+}
+
+.page-bach300-cbt22-maratona .bach300-cbt22-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1813 / 343;
+  object-fit: cover;
+}
+
+.page-bach300-cbt22-maratona .maratona-top,
+.page-bach300-cbt22-maratona .chi-siamo-wrapper,
+.page-bach300-cbt22-maratona .maratona-list {
+  max-width: 932px;
+  margin-inline: auto;
+}
+
+.maratona-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.maratona-title,
+.maratona-subtitle {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.maratona-title {
+  font-size: 84px;
+  line-height: 1.15;
+}
+
+.maratona-subtitle {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.page-bach300-cbt22-maratona .maratona-back {
+  width: 241px;
+}
+
+.page-bach300-cbt22-maratona .chi-siamo-wrapper {
+  margin-bottom: 2rem;
+}
+
+.page-bach300-cbt22-maratona .chi-siamo-title {
+  margin-top: 0;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.page-bach300-cbt22-maratona .chi-siamo-text p {
+  max-width: none;
+  margin: 0;
+}
+
+.maratona-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 384px));
+  justify-content: space-between;
+  column-gap: 2rem;
+  row-gap: 5rem;
+  margin-top: 4rem;
+}
+
+.maratona-entry__image {
+  display: block;
+  line-height: 0;
+}
+
+.maratona-entry__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 384 / 249;
+  border: 2px solid #1f1f1f;
+  border-radius: 4px;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+.maratona-entry__title,
+.maratona-entry__role,
+.maratona-entry__name {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  color: #000;
+}
+
+.maratona-entry__title {
+  margin-top: 1rem;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.maratona-entry__role {
+  margin-top: 0.75rem;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.maratona-entry__name {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .page-bach300-cbt22-maratona .maratona-top {
+    padding-inline: 1rem;
+  }
+
+  .maratona-title {
+    font-size: 52px;
+  }
+
+  .maratona-subtitle {
+    font-size: 30px;
+  }
+
+  .page-bach300-cbt22-maratona .chi-siamo-wrapper,
+  .page-bach300-cbt22-maratona .maratona-list {
+    box-sizing: border-box;
+    padding-inline: 1rem;
+  }
+
+  .page-bach300-cbt22-maratona .chi-siamo-title {
+    text-align: left;
+    justify-content: flex-start;
+    margin-bottom: 0.75rem;
+  }
+
+  .maratona-list {
+    grid-template-columns: 1fr;
+    row-gap: 2.5rem;
+    margin-top: 2rem;
+  }
+}
+
 .bach300-child-links {
   display: grid;
   grid-template-columns: repeat(2, 241px);
@@ -5759,5 +5917,39 @@ footer a {
   .collaborazioni-item__chevron {
     width: 24px;
     height: 24px;
+  }
+}
+
+/* =============================================
+   Bach300 child pages — mobile banner
+   No gap under the header. Banners with a dedicated mobile image
+   (.banner-picture--mobile, see jsbach_banner_picture()) show it as is;
+   the others (CÜ26) get their desktop image at full width.
+   ============================================= */
+.banner-picture {
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .page-bach300-child {
+    padding-top: 0;
+  }
+
+  .page-bach300-child .bach300-child-banner,
+  .page-bach300-child .ies23-banner {
+    margin-top: -1px;
+    overflow: hidden;
+  }
+
+  .page-bach300-child .banner-picture img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: initial;
+  }
+
+  .page-bach300-child .bach300-cu26-banner img {
+    aspect-ratio: 1185 / 328;
   }
 }

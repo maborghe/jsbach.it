@@ -36,12 +36,7 @@ $render_button = static function( array $button, string $extra_classes = '' ) : 
     <h1 class="screen-reader-text"><?php echo esc_html( $data['title'] ); ?></h1>
 
     <figure class="bach300-child-banner bach300-jp24-banner">
-        <img
-            src="<?php echo esc_url( $data['banner']['src'] ); ?>"
-            alt="<?php echo esc_attr( $data['banner']['alt'] ); ?>"
-            loading="eager"
-            decoding="async"
-        >
+        <?php jsbach_banner_picture( $data['banner'] ); ?>
     </figure>
 
     <div class="bach300-child-content">

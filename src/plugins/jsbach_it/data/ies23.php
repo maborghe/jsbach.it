@@ -4,6 +4,7 @@ return [
     'title'  => 'I&S23',
     'banner' => [
         'src' => '/wp-content/uploads/bach300/ies23/ies23-banner.png',
+        'src_mobile' => '/wp-content/uploads/bach300/ies23/ies23-banner-mobile.webp',
         'alt' => 'I&S23 - Invenzioni & Sinfonie 2023',
     ],
     'intro'  => <<<'HTML'

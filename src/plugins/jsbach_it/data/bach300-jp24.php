@@ -4,6 +4,7 @@ return [
     'title'  => 'JP24',
     'banner' => [
         'src' => '/wp-content/uploads/bach300/jp24/jp24-banner.png',
+        'src_mobile' => '/wp-content/uploads/bach300/jp24/jp24-banner-mobile.png',
         'alt' => 'JP24',
     ],
     'links'  => [

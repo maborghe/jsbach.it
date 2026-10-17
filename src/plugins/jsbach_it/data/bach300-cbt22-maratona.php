@@ -1,0 +1,442 @@
+<?php
+// Content data for the "Maratona CBT22" Bach300 page.
+return [
+    'title'  => 'Maratona CBT22',
+    'banner' => [
+        'src' => '/wp-content/uploads/bach300/cbt22/cbt22-banner.jpg',
+        'src_mobile' => '/wp-content/uploads/bach300/cbt22/cbt22-banner-mobile.webp',
+        'alt' => 'CBT 1722-2022: trecento anni del Clavicembalo ben temperato',
+    ],
+    'hero'   => [
+        'title'    => 'Maratona CBT22',
+        'subtitle' => '24 appuntamenti per 24 preludi e fughe',
+    ],
+    'back'   => [
+        'label' => 'Torna a CBT22',
+        'url'   => '/bach300/cbt22',
+    ],
+    'sections' => [
+        [
+            'title' => 'In viaggio con il CBT',
+            'text'  => <<<'HTML'
+L&rsquo;ascolto e lo studio del <em>Clavicembalo ben temperato</em> sono spesso paragonati ad un lungo viaggio attraverso l&rsquo;esplorazione delle sonorit&agrave; della tastiera in tutte le tonalit&agrave;. Per noi, questo viaggio, non pu&ograve; che essere in compagnia di amici, colleghi, grandi artisti italiani o attivi nel nostro Paese, che nel corso di tutto il 2022, ogni due settimane, si passeranno il testimone e proporranno un nuovo Preludio e fuga.
+HTML,
+        ],
+        [
+            'title' => '24 preludi e 24 fughe',
+            'text'  => <<<'HTML'
+24 tappe alla scoperta di 24 coppie di Preludi e fughe, presentati e interpretati su strumenti storici come il clavicembalo, il clavicordo e l&rsquo;organo, su strumenti a tastiera moderni (il pianoforte e la fisarmonica) ma anche in trascrizioni originali per formazioni sempre varie.
+HTML,
+        ],
+    ],
+    'entries' => [
+        [
+            'numeral' => 'I',
+            'title' => 'Preludio e fuga in Do magg.',
+            'bwv' => '846',
+            'presenter' => [
+                'name' => 'Cipriana Smarandescu',
+                'url' => 'https://www.youtube.com/watch?v=dzr5TKuXy-s',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/01-presenta.webp',
+                'alt' => 'Presentazione: Cipriana Smarandescu',
+            ],
+            'performer' => [
+                'name' => 'Cipriana Smarandescu (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=q1Ybais64N0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/01-esegue.webp',
+                'alt' => 'Esecuzione: Cipriana Smarandescu (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'II',
+            'title' => 'Preludio e fuga in Do min.',
+            'bwv' => '847',
+            'presenter' => [
+                'name' => 'Andrea Buccarella',
+                'url' => 'https://www.youtube.com/watch?v=Tog-bfuHtqY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/02-presenta.webp',
+                'alt' => 'Presentazione: Andrea Buccarella',
+            ],
+            'performer' => [
+                'name' => 'Andrea Buccarella (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=lQToXmpHRkY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/02-esegue.webp',
+                'alt' => 'Esecuzione: Andrea Buccarella (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'III',
+            'title' => 'Preludio e fuga in Do diesis magg.',
+            'bwv' => '848',
+            'presenter' => [
+                'name' => 'Mariangela Vacatello',
+                'url' => 'https://www.youtube.com/watch?v=xk77waQfQMo',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/03-presenta.webp',
+                'alt' => 'Presentazione: Mariangela Vacatello',
+            ],
+            'performer' => [
+                'name' => 'Mariangela Vacatello (pianoforte)',
+                'url' => 'https://www.youtube.com/watch?v=SyGUPsRPik0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/03-esegue.webp',
+                'alt' => 'Esecuzione: Mariangela Vacatello (pianoforte)',
+            ],
+        ],
+        [
+            'numeral' => 'IV',
+            'title' => 'Preludio e fuga in Do diesis min.',
+            'bwv' => '849',
+            'presenter' => [
+                'name' => 'Enrico Baiano',
+                'url' => 'https://www.youtube.com/watch?v=CriqXiiYm-U',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/04-presenta.webp',
+                'alt' => 'Presentazione: Enrico Baiano',
+            ],
+            'performer' => [
+                'name' => 'Enrico Baiano (fortepiano)',
+                'url' => 'https://www.youtube.com/watch?v=4yQ4YgfJPKY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/04-esegue.webp',
+                'alt' => 'Esecuzione: Enrico Baiano (fortepiano)',
+            ],
+        ],
+        [
+            'numeral' => 'V',
+            'title' => 'Preludio e fuga in Re magg.',
+            'bwv' => '850',
+            'presenter' => [
+                'name' => 'Maria Cefalà',
+                'url' => 'https://www.youtube.com/watch?v=ENZlsLnIysk',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/05-presenta.webp',
+                'alt' => 'Presentazione: Maria Cefalà',
+            ],
+            'performer' => [
+                'name' => 'Maria Cefalà (pianoforte)',
+                'url' => 'https://www.youtube.com/watch?v=QOyI7aJb2Gw',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/05-esegue.webp',
+                'alt' => 'Esecuzione: Maria Cefalà (pianoforte)',
+            ],
+        ],
+        [
+            'numeral' => 'VI',
+            'title' => 'Preludio e fuga in Re min.',
+            'bwv' => '851',
+            'presenter' => [
+                'name' => 'Giorgio Dellarole',
+                'url' => 'https://www.youtube.com/watch?v=R-30gMm7-r0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/06-presenta.webp',
+                'alt' => 'Presentazione: Giorgio Dellarole',
+            ],
+            'performer' => [
+                'name' => 'Giorgio Dellarole (fisarmonica)',
+                'url' => 'https://www.youtube.com/watch?v=Nt6qqq_XPQw',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/06-esegue.webp',
+                'alt' => 'Esecuzione: Giorgio Dellarole (fisarmonica)',
+            ],
+        ],
+        [
+            'numeral' => 'VII',
+            'title' => 'Preludio e fuga in Mi bemolle magg.',
+            'bwv' => '852',
+            'presenter' => [
+                'name' => 'Gilberto Scordari',
+                'url' => 'https://www.youtube.com/watch?v=UnsO9MDnAHw',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/07-presenta.webp',
+                'alt' => 'Presentazione: Gilberto Scordari',
+            ],
+            'performer' => [
+                'name' => 'Gilberto Scordari (organo)',
+                'url' => 'https://www.youtube.com/watch?v=faggVyuGFkA',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/07-esegue.webp',
+                'alt' => 'Esecuzione: Gilberto Scordari (organo)',
+            ],
+        ],
+        [
+            'numeral' => 'VIII',
+            'title' => 'Preludio e fuga in Mi bemolle min.',
+            'bwv' => '853',
+            'presenter' => [
+                'name' => 'Chiara Bertoglio',
+                'url' => 'https://www.youtube.com/watch?v=UsYGrGyjWe0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/08-presenta.webp',
+                'alt' => 'Presentazione: Chiara Bertoglio',
+            ],
+            'performer' => [
+                'name' => 'Chiara Bertoglio (pianoforte)',
+                'url' => 'https://www.youtube.com/watch?v=hmLEtXnJFyY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/08-esegue.webp',
+                'alt' => 'Esecuzione: Chiara Bertoglio (pianoforte)',
+            ],
+        ],
+        [
+            'numeral' => 'IX',
+            'title' => 'Preludio e fuga in Mi magg.',
+            'bwv' => '854',
+            'presenter' => [
+                'name' => 'Trio Quodlibet (archi)',
+                'url' => 'https://www.youtube.com/watch?v=yycY5H9JP7M',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/09-presenta.webp',
+                'alt' => 'Presentazione: Trio Quodlibet (archi)',
+            ],
+            'performer' => [
+                'name' => 'Trio Quodlibet (archi)',
+                'url' => 'https://www.youtube.com/watch?v=9FIs-TEoxFY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/09-esegue.webp',
+                'alt' => 'Esecuzione: Trio Quodlibet (archi)',
+            ],
+        ],
+        [
+            'numeral' => 'X',
+            'title' => 'Preludio e fuga in Mi min.',
+            'bwv' => '855',
+            'presenter' => [
+                'name' => 'Ugo Nastrucci & Stefan Sandru',
+                'url' => 'https://www.youtube.com/watch?v=rKNx2NNqxzs',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/10-presenta.webp',
+                'alt' => 'Presentazione: Ugo Nastrucci & Stefan Sandru',
+            ],
+            'performer' => [
+                'name' => 'Ugo Nastrucci & Stefan Sandru (liuti)',
+                'url' => 'https://www.youtube.com/watch?v=oHx5IRvAnII',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/10-esegue.webp',
+                'alt' => 'Esecuzione: Ugo Nastrucci & Stefan Sandru (liuti)',
+            ],
+        ],
+        [
+            'numeral' => 'XI',
+            'title' => 'Preludio e fuga in Fa magg.',
+            'bwv' => '856',
+            'presenter' => [
+                'name' => 'Giulio De Nardo',
+                'url' => 'https://www.youtube.com/watch?v=Kyi2Sw9IZ3A',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/11-presenta.webp',
+                'alt' => 'Presentazione: Giulio De Nardo',
+            ],
+            'performer' => [
+                'name' => 'Giulio De Nardo (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=I70juwNX5ME',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/11-esegue.webp',
+                'alt' => 'Esecuzione: Giulio De Nardo (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'XII',
+            'title' => 'Preludio e fuga in Fa min.',
+            'bwv' => '857',
+            'presenter' => [
+                'name' => 'Lorenzo Ghielmi',
+                'url' => 'https://www.youtube.com/watch?v=viTSqGmUyeY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/12-presenta.webp',
+                'alt' => 'Presentazione: Lorenzo Ghielmi',
+            ],
+            'performer' => [
+                'name' => 'Lorenzo Ghielmi (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=bwEaTK4VP9E',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/12-esegue.webp',
+                'alt' => 'Esecuzione: Lorenzo Ghielmi (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'XIII',
+            'title' => 'Preludio e fuga in Fa diesis magg.',
+            'bwv' => '858',
+            'presenter' => [
+                'name' => 'Martina Consonni',
+                'url' => 'https://www.youtube.com/watch?v=3tBXaz_Ayh0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/13-presenta.webp',
+                'alt' => 'Presentazione: Martina Consonni',
+            ],
+            'performer' => [
+                'name' => 'Martina Consonni (pianoforte)',
+                'url' => 'https://www.youtube.com/watch?v=tN7-hRWuLWM',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/13-esegue.webp',
+                'alt' => 'Esecuzione: Martina Consonni (pianoforte)',
+            ],
+        ],
+        [
+            'numeral' => 'XIV',
+            'title' => 'Preludio e fuga in Fa diesis min.',
+            'bwv' => '859',
+            'presenter' => [
+                'name' => 'Marco Crosetto',
+                'url' => 'https://www.youtube.com/watch?v=JRaOTVucs1Y',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/14-presenta.webp',
+                'alt' => 'Presentazione: Marco Crosetto',
+            ],
+            'performer' => [
+                'name' => 'Marco Crosetto (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=sf4mOCKfQ60',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/14-esegue.webp',
+                'alt' => 'Esecuzione: Marco Crosetto (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'XV',
+            'title' => 'Preludio e fuga in Sol magg.',
+            'bwv' => '860',
+            'presenter' => [
+                'name' => 'Davide Pozzi',
+                'url' => 'https://www.youtube.com/watch?v=WcJ9PW7o78o',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/15-presenta.webp',
+                'alt' => 'Presentazione: Davide Pozzi',
+            ],
+            'performer' => [
+                'name' => 'Davide Pozzi (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=Rg248zS_R_I',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/15-esegue.webp',
+                'alt' => 'Esecuzione: Davide Pozzi (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'XVI',
+            'title' => 'Preludio e fuga in Sol min.',
+            'bwv' => '861',
+            'presenter' => [
+                'name' => 'Ensemble Locatelli',
+                'url' => 'https://www.youtube.com/watch?v=iTxmXFmgm4c',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/16-presenta.webp',
+                'alt' => 'Presentazione: Ensemble Locatelli',
+            ],
+            'performer' => [
+                'name' => 'Ensemble Locatelli',
+                'url' => 'https://www.youtube.com/watch?v=g_5ElES2BWM',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/16-esegue.webp',
+                'alt' => 'Esecuzione: Ensemble Locatelli',
+            ],
+        ],
+        [
+            'numeral' => 'XVII',
+            'title' => 'Preludio e fuga in La bemolle magg.',
+            'bwv' => '862',
+            'presenter' => [
+                'name' => 'Maurizio Zaccaria',
+                'url' => 'https://www.youtube.com/watch?v=hUdX5Gtq5NY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/17-presenta.webp',
+                'alt' => 'Presentazione: Maurizio Zaccaria',
+            ],
+            'performer' => [
+                'name' => 'Maurizio Zaccaria (pianoforte)',
+                'url' => 'https://www.youtube.com/watch?v=hqz5GfnktQo',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/17-esegue.webp',
+                'alt' => 'Esecuzione: Maurizio Zaccaria (pianoforte)',
+            ],
+        ],
+        [
+            'numeral' => 'XVIII',
+            'title' => 'Preludio e fuga in Sol diesis min.',
+            'bwv' => '863',
+            'presenter' => [
+                'name' => 'Sossio Capasso',
+                'url' => 'https://www.youtube.com/watch?v=w2d9K8EUVLY',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/18-presenta.webp',
+                'alt' => 'Presentazione: Sossio Capasso',
+            ],
+            'performer' => [
+                'name' => 'Sossio Capasso (clavicembalo)',
+                'url' => 'https://www.youtube.com/watch?v=1tUVdN230jg',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/18-esegue.webp',
+                'alt' => 'Esecuzione: Sossio Capasso (clavicembalo)',
+            ],
+        ],
+        [
+            'numeral' => 'XIX',
+            'title' => 'Preludio e fuga in La magg.',
+            'bwv' => '864',
+            'presenter' => [
+                'name' => 'Adriano Falcioni',
+                'url' => 'https://www.youtube.com/watch?v=-0eNu0YRVvw',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/19-presenta.webp',
+                'alt' => 'Presentazione: Adriano Falcioni',
+            ],
+            'performer' => [
+                'name' => 'Adriano Falcioni (organo)',
+                'url' => 'https://www.youtube.com/watch?v=3J3Ja3bZPo0',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/19-esegue.webp',
+                'alt' => 'Esecuzione: Adriano Falcioni (organo)',
+            ],
+        ],
+        [
+            'numeral' => 'XX',
+            'title' => 'Preludio e fuga in La min.',
+            'bwv' => '865',
+            'presenter' => [
+                'name' => 'Enrico Viccardi',
+                'url' => 'https://www.youtube.com/watch?v=91L3qd-StCE',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/20-presenta.webp',
+                'alt' => 'Presentazione: Enrico Viccardi',
+            ],
+            'performer' => [
+                'name' => 'Enrico Viccardi (organo)',
+                'url' => 'https://www.youtube.com/watch?v=n3Bl07Cdbfg',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/20-esegue.webp',
+                'alt' => 'Esecuzione: Enrico Viccardi (organo)',
+            ],
+        ],
+        [
+            'numeral' => 'XXI',
+            'title' => 'Preludio e fuga in Si bemolle magg.',
+            'bwv' => '866',
+            'presenter' => [
+                'name' => 'Filippo Lattanzi',
+                'url' => 'https://www.youtube.com/watch?v=7zykWXh7Gbc',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/21-presenta.webp',
+                'alt' => 'Presentazione: Filippo Lattanzi',
+            ],
+            'performer' => [
+                'name' => 'Filippo Lattanzi (marimba)',
+                'url' => 'https://www.youtube.com/watch?v=J2XvsxoGb24',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/21-esegue.webp',
+                'alt' => 'Esecuzione: Filippo Lattanzi (marimba)',
+            ],
+        ],
+        [
+            'numeral' => 'XXII',
+            'title' => 'Preludio e fuga in Si bemolle min.',
+            'bwv' => '867',
+            'presenter' => [
+                'name' => 'Duo DissonAnce',
+                'url' => 'https://www.youtube.com/watch?v=Rj-o-bjeDvw',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/22-presenta.webp',
+                'alt' => 'Presentazione: Duo DissonAnce',
+            ],
+            'performer' => [
+                'name' => 'Duo DissonAnce (fisarmoniche)',
+                'url' => 'https://www.youtube.com/watch?v=iaz3RU2VMlg',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/22-esegue.webp',
+                'alt' => 'Esecuzione: Duo DissonAnce (fisarmoniche)',
+            ],
+        ],
+        [
+            'numeral' => 'XXIII',
+            'title' => 'Preludio e fuga in Si magg.',
+            'bwv' => '868',
+            'presenter' => [
+                'name' => 'Matteo Messori',
+                'url' => 'https://www.youtube.com/watch?v=5exmGGYRo9Y',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/23-presenta.webp',
+                'alt' => 'Presentazione: Matteo Messori',
+            ],
+            'performer' => [
+                'name' => 'Matteo Messori (clavicordo)',
+                'url' => 'https://www.youtube.com/watch?v=LOVz1VzX2R4',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/23-esegue.webp',
+                'alt' => 'Esecuzione: Matteo Messori (clavicordo)',
+            ],
+        ],
+        [
+            'numeral' => 'XXIV',
+            'title' => 'Preludio e fuga in Si min.',
+            'bwv' => '869',
+            'presenter' => [
+                'name' => 'Gianluca Cagnani',
+                'url' => 'https://www.youtube.com/watch?v=PHlWjETi6Y8',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/24-presenta.webp',
+                'alt' => 'Presentazione: Gianluca Cagnani',
+            ],
+            'performer' => [
+                'name' => 'Gianluca Cagnani (organo)',
+                'url' => 'https://www.youtube.com/watch?v=_nrSa4nV7ZA',
+                'image' => '/wp-content/uploads/bach300/cbt22/maratona/24-esegue.webp',
+                'alt' => 'Esecuzione: Gianluca Cagnani (organo)',
+            ],
+        ],
+    ],
+];

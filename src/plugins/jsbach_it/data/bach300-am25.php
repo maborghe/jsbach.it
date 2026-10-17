@@ -4,6 +4,7 @@ return [
     'title'  => 'AM25',
     'banner' => [
         'src' => '/wp-content/uploads/bach300/am25/am25-banner.png',
+        'src_mobile' => '/wp-content/uploads/bach300/am25/am25-banner-mobile.png',
         'alt' => 'AM25',
     ],
     'intro' => [

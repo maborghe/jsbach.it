@@ -4,6 +4,7 @@ return [
     'title'  => 'C&C25',
     'banner' => [
         'src' => '/wp-content/uploads/bach300/cc25/cc25-banner.png',
+        'src_mobile' => '/wp-content/uploads/bach300/cc25/cc25-banner-mobile.png',
         'alt' => 'C&C25',
     ],
     'intro' => [
