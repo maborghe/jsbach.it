@@ -24,7 +24,7 @@ HTML,
         [
             'label'   => 'CBT Giovani',
             'variant' => 'blue',
-            'url'     => '/bach300/cbt22/giovani',
+            'url'     => '/bach300/cbt22/cbt-giovani',
         ],
         [
             'label'   => 'Convegno CBT',

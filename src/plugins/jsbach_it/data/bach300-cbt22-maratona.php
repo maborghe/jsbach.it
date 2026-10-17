@@ -11,10 +11,6 @@ return [
         'title'    => 'Maratona CBT22',
         'subtitle' => '24 appuntamenti per 24 preludi e fughe',
     ],
-    'back'   => [
-        'label' => 'Torna a CBT22',
-        'url'   => '/bach300/cbt22',
-    ],
     'sections' => [
         [
             'title' => 'In viaggio con il CBT',

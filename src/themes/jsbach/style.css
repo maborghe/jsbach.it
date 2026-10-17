@@ -514,17 +514,18 @@ footer a {
 }
 
 .maratona-title {
+  position: relative;
+  left: -100px;
   font-size: 84px;
+  font-style: italic;
   line-height: 1.15;
 }
 
 .maratona-subtitle {
+  position: relative;
+  left: -100px;
   font-size: 40px;
   line-height: 1.2;
-}
-
-.page-bach300-cbt22-maratona .maratona-back {
-  width: 241px;
 }
 
 .page-bach300-cbt22-maratona .chi-siamo-wrapper {
@@ -603,10 +604,12 @@ footer a {
   }
 
   .maratona-title {
+    left: 0;
     font-size: 52px;
   }
 
   .maratona-subtitle {
+    left: 0;
     font-size: 30px;
   }
 
@@ -626,6 +629,264 @@ footer a {
     grid-template-columns: 1fr;
     row-gap: 2.5rem;
     margin-top: 2rem;
+  }
+}
+
+/* CBT Giovani (+ Risultati) */
+.page-bach300-cbt22-cbt-giovani .bach300-child-banner {
+  margin: -1px 0 3rem;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.page-bach300-cbt22-cbt-giovani .bach300-child-content {
+  max-width: 1185px;
+}
+
+.page-bach300-cbt22-cbt-giovani .bach300-cbt22-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1813 / 343;
+  object-fit: cover;
+}
+
+.page-bach300-cbt22-cbt-giovani .cbt-giovani-top,
+.page-bach300-cbt22-cbt-giovani .chi-siamo-wrapper,
+.page-bach300-cbt22-cbt-giovani .cbt-giovani-profiles {
+  max-width: 1136px;
+  margin-inline: auto;
+}
+
+.cbt-giovani-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.cbt-giovani-title,
+.cbt-giovani-subtitle,
+.cbt-giovani-dates {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-weight: 400;
+  color: #000;
+}
+
+.cbt-giovani-title {
+  font-size: 84px;
+  font-style: italic;
+  line-height: 1.15;
+}
+
+.cbt-giovani-subtitle {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.cbt-giovani-dates {
+  margin-top: -1rem;
+  font-size: 30px;
+  line-height: 1.2;
+  font-style: italic;
+}
+
+.page-bach300-cbt22-cbt-giovani .chi-siamo-wrapper {
+  margin-bottom: 2rem;
+}
+
+.page-bach300-cbt22-cbt-giovani .chi-siamo-title {
+  margin-top: 0;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.page-bach300-cbt22-cbt-giovani .chi-siamo-text p {
+  max-width: none;
+  margin: 0 0 1rem;
+}
+
+.page-bach300-cbt22-cbt-giovani .chi-siamo-text p:last-child {
+  margin-bottom: 0;
+}
+
+.page-bach300-cbt22-cbt-giovani .cbt-giovani-links {
+  grid-template-columns: repeat(2, minmax(0, 292px));
+  column-gap: 40px;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.cbt-giovani-links .bach300-child-link {
+  width: 100%;
+  min-height: 89px;
+  border: 0;
+  background: #2b81c2;
+  color: #fff;
+}
+
+.cbt-giovani-links .bach300-child-link:hover,
+.cbt-giovani-links .bach300-child-link:focus-visible {
+  background: #2b81c2;
+  color: #fff;
+}
+
+.cbt-giovani-links .bach300-child-link__inner {
+  min-height: 89px;
+}
+
+.cbt-giovani-links .bach300-child-link__label {
+  margin-right: 0;
+  font-style: italic;
+}
+
+.cbt-giovani-links .bach300-child-link__icon {
+  margin-left: 19.5px;
+}
+
+.cbt-giovani-links .bach300-child-link__icon svg {
+  fill: #fff;
+}
+
+.page-bach300-cbt22-cbt-giovani .cbt-giovani-lead {
+  font-size: 34px;
+  line-height: 1.25;
+}
+
+.cbt-giovani-section {
+  margin-top: 3rem;
+}
+
+.cbt-giovani-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.cbt-giovani-logos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.cbt-giovani-partners {
+  margin-top: 3rem;
+}
+
+.page-bach300-cbt22-cbt-giovani .cbt-giovani-partners:last-child {
+  margin-bottom: 4rem;
+}
+
+.cbt-giovani-profiles {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.cbt-giovani-profile {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  column-gap: 2rem;
+  align-items: start;
+}
+
+.cbt-giovani-profile__image {
+  display: block;
+  width: 165px;
+  height: 165px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.cbt-giovani-profile__name,
+.cbt-giovani-profile__role,
+.cbt-giovani-profile__note {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  color: #000;
+}
+
+.cbt-giovani-profile__name {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.cbt-giovani-profile__role {
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.cbt-giovani-profile__note {
+  margin-top: 0.5rem;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cbt-giovani-profile__body p:not([class]) {
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 768px) {
+  .page-bach300-cbt22-cbt-giovani .cbt-giovani-top,
+  .page-bach300-cbt22-cbt-giovani .chi-siamo-wrapper,
+  .page-bach300-cbt22-cbt-giovani .cbt-giovani-profiles {
+    box-sizing: border-box;
+    padding-inline: 1rem;
+  }
+
+  .cbt-giovani-title {
+    font-size: 52px;
+  }
+
+  .cbt-giovani-subtitle {
+    font-size: 30px;
+  }
+
+  .cbt-giovani-dates {
+    font-size: 24px;
+  }
+
+  .page-bach300-cbt22-cbt-giovani .cbt-giovani-lead {
+    font-size: 28px;
+  }
+
+  .page-bach300-cbt22-cbt-giovani .chi-siamo-title {
+    text-align: left;
+    justify-content: flex-start;
+    margin-bottom: 0.75rem;
+  }
+
+  .page-bach300-cbt22-cbt-giovani .cbt-giovani-links {
+    grid-template-columns: minmax(0, 292px);
+    row-gap: 24px;
+  }
+
+  .cbt-giovani-section,
+  .cbt-giovani-partners {
+    margin-top: 2rem;
+  }
+
+  .cbt-giovani-logos {
+    gap: 1.5rem 2rem;
+  }
+
+  .cbt-giovani-profile {
+    grid-template-columns: 1fr;
+    row-gap: 1rem;
   }
 }
 
@@ -1491,7 +1752,7 @@ footer a {
 .ies23-interviews-grid {
   display: grid;
   grid-template-columns: repeat(2, 291px);
-  gap: 2rem 3rem;
+  gap: 2rem;
   justify-content: start;
   width: max-content;
   max-width: 100%;

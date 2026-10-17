@@ -42,17 +42,6 @@ $render_credit = static function( array $item, string $emoji, string $label ) : 
         <section class="maratona-top">
             <h2 class="maratona-title"><?php echo esc_html( $data['hero']['title'] ); ?></h2>
             <p class="maratona-subtitle"><?php echo esc_html( $data['hero']['subtitle'] ); ?></p>
-
-            <a class="bach300-child-link maratona-back" href="<?php echo esc_url( $data['back']['url'] ); ?>">
-                <span class="bach300-child-link__inner">
-                    <span class="bach300-child-link__label"><?php echo esc_html( $data['back']['label'] ); ?></span>
-                    <span class="bach300-child-link__icon" aria-hidden="true">
-                        <svg viewBox="0 0 60 60" role="presentation" focusable="false">
-                            <path d="M46.5 28.9L20.6 3c-.6-.6-1.6-.6-2.2 0l-4.8 4.8c-.6.6-.6 1.6 0 2.2l19.8 20-19.9 19.9c-.6.6-.6 1.6 0 2.2l4.8 4.8c.6.6 1.6.6 2.2 0l21-21 4.8-4.8c.8-.6.8-1.6.2-2.2z"></path>
-                        </svg>
-                    </span>
-                </span>
-            </a>
         </section>
 
         <?php foreach ( $data['sections'] as $section ) : ?>
