@@ -6216,10 +6216,14 @@ footer a {
 }
 
 /* Convegno CBT (reuses the CBT Giovani section above) */
-.page-bach300-cbt22-convegno .convegno-link-note {
-  display: block;
-  padding: 0 1rem 0.75rem;
-  font-size: 18px;
+.page-bach300-cbt22-convegno .cbt-giovani-links .bach300-child-link,
+.page-bach300-cbt22-convegno .cbt-giovani-links .bach300-child-link:hover,
+.page-bach300-cbt22-convegno .cbt-giovani-links .bach300-child-link:focus-visible {
+  background: #5cbc39;
+}
+
+.page-bach300-cbt22-convegno .chi-siamo-text .convegno-link-note {
+  margin: 0.75rem 0 0;
+  font-size: 20px;
   font-style: italic;
-  text-align: center;
 }

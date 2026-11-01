@@ -24,6 +24,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-cbt22-convegno.php';
 
                 <div class="bach300-child-links cbt-giovani-links">
                     <?php foreach ( $data['links'] as $link ) : ?>
+                        <div class="convegno-link">
                         <a class="bach300-child-link" href="<?php echo esc_url( $link['url'] ); ?>">
                             <span class="bach300-child-link__inner">
                                 <span class="bach300-child-link__label"><?php echo esc_html( $link['label'] ); ?></span>
@@ -33,10 +34,11 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/bach300-cbt22-convegno.php';
                                     </svg>
                                 </span>
                             </span>
-                            <?php if ( ! empty( $link['note'] ) ) : ?>
-                                <span class="convegno-link-note"><?php echo esc_html( $link['note'] ); ?></span>
-                            <?php endif; ?>
                         </a>
+                        <?php if ( ! empty( $link['note'] ) ) : ?>
+                            <p class="convegno-link-note"><?php echo esc_html( $link['note'] ); ?></p>
+                        <?php endif; ?>
+                        </div>
                     <?php endforeach; ?>
                 </div>
             </div>
