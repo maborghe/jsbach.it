@@ -66,6 +66,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'parent_path' => 'bach300/cbt22/convegno',
         ],
         [
+            'path'        => 'bach300/cbt22/convegno/programma',
+            'title'       => 'Programma',
+            'template'    => 'page-programma.php',
+            'parent_path' => 'bach300/cbt22/convegno',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',

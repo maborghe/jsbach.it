@@ -6239,3 +6239,92 @@ footer a {
 .page-bach300-cbt22-convegno-cfp .convegno-pdf-link {
   font-style: italic;
 }
+
+/* Convegno CBT – Programma */
+.page-bach300-cbt22-convegno-programma .convegno-day {
+  max-width: 1136px;
+  margin: 3rem auto 0;
+  padding: 3rem 0 0;
+  border-top: 3px dotted #333;
+}
+
+.page-bach300-cbt22-convegno-programma .cbt-giovani-intro + .convegno-day {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-day > *,
+.page-bach300-cbt22-convegno-programma .convegno-item {
+  margin-left: 0;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-day__date,
+.page-bach300-cbt22-convegno-programma .convegno-item__title {
+  margin: 0;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: var(--wp--preset--font-size--medium);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-day__date {
+  font-size: 34px;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-day__venue,
+.page-bach300-cbt22-convegno-programma .convegno-item p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-day__venue {
+  margin-bottom: 2rem;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-item {
+  margin-bottom: 2rem;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-item__time {
+  margin-right: 0.4em;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-item__chair,
+.page-bach300-cbt22-convegno-programma .convegno-item__venue,
+.page-bach300-cbt22-convegno-programma .convegno-talk {
+  margin-left: 1.5rem;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-talk {
+  margin-top: 1rem;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-talk__title .convegno-it {
+  font-style: italic;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-sep,
+.page-bach300-cbt22-convegno-programma .convegno-en {
+  color: #777;
+}
+
+.page-bach300-cbt22-convegno-programma .convegno-item__title .convegno-en {
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .page-bach300-cbt22-convegno-programma .convegno-day {
+    box-sizing: border-box;
+    padding-inline: 1rem;
+  }
+
+  .page-bach300-cbt22-convegno-programma .convegno-day__date {
+    font-size: 28px;
+  }
+
+  .page-bach300-cbt22-convegno-programma .convegno-item__chair,
+  .page-bach300-cbt22-convegno-programma .convegno-item__venue,
+  .page-bach300-cbt22-convegno-programma .convegno-talk {
+    margin-left: 1rem;
+  }
+}
