@@ -6214,3 +6214,12 @@ footer a {
     aspect-ratio: 1185 / 328;
   }
 }
+
+/* Convegno CBT (reuses the CBT Giovani section above) */
+.page-bach300-cbt22-convegno .convegno-link-note {
+  display: block;
+  padding: 0 1rem 0.75rem;
+  font-size: 18px;
+  font-style: italic;
+  text-align: center;
+}

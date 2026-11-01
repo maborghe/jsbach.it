@@ -54,6 +54,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'parent_path' => 'bach300/cbt22/cbt-giovani',
         ],
         [
+            'path'        => 'bach300/cbt22/convegno',
+            'title'       => 'Convegno CBT',
+            'template'    => 'page-convegno.php',
+            'parent_path' => 'bach300/cbt22',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',
