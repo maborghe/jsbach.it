@@ -17,6 +17,7 @@ require_once JSBACH_IT_PLUGIN_DIR . 'includes/associarsi-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/regolamenti-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/patrocini-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/collaborazioni-page.php';
+require_once JSBACH_IT_PLUGIN_DIR . 'includes/contatti-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/risorse-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/ies23-page.php';
 require_once JSBACH_IT_PLUGIN_DIR . 'includes/parole.php';
@@ -41,6 +42,7 @@ function jsbach_it_activate() {
     jsbach_it_regolamenti_page_activate();
     jsbach_it_patrocini_page_activate();
     jsbach_it_collaborazioni_page_activate();
+    jsbach_it_contatti_page_activate();
     jsbach_it_risorse_page_activate();
     jsbach_it_ies23_page_activate();
     jsbach_it_parole_activate();
