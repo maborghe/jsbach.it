@@ -60,9 +60,7 @@ $data = require WP_PLUGIN_DIR . '/jsbach_it/data/home.php';
     <section class="home-band home-band--cream home-newsletter" aria-label="Newsletter">
         <p class="home-newsletter__heading"><?php echo esc_html( $data['newsletter']['heading'] ); ?></p>
         <p class="home-newsletter__text"><?php echo esc_html( $data['newsletter']['text'] ); ?></p>
-        <a class="home-newsletter__cta" href="<?php echo esc_url( $data['newsletter']['cta']['url'] ); ?>">
-            <?php echo esc_html( $data['newsletter']['cta']['label'] ); ?>
-        </a>
+        <?php jsbach_it_newsletter_render_form( 'home-newsletter' ); ?>
     </section>
 
 </main>

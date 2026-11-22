@@ -86,6 +86,5 @@ return [
     'newsletter' => [
         'heading'    => 'Non perderti nemmeno una novità!',
         'text'       => 'Iscriviti alla nostra newsletter inserendo il tuo indirizzo email:',
-        'cta'        => [ 'label' => 'Iscriviti', 'url' => '/newsletter' ],
     ],
 ];
