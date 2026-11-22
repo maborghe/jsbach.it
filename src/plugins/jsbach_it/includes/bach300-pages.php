@@ -72,6 +72,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'parent_path' => 'bach300/cbt22/convegno',
         ],
         [
+            'path'        => 'bach300/cu26-1',
+            'title'       => 'CÜ26 – Parte I',
+            'template'    => 'page-cu26-1.php',
+            'parent_path' => 'bach300',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',

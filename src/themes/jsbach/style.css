@@ -6516,3 +6516,72 @@ footer a {
     margin: 0;
   }
 }
+
+/* ==========================================================================
+   Bach300 — CÜ26 Parte I (/bach300/cu26-1)
+   Reuses the .page-bach300-cu26 section above (tiles, modal, banner).
+   ========================================================================== */
+.page-bach300-cu26-1 .bach300-cu26-modal__body h3 {
+  margin: 1.5rem 0 0.75rem;
+  font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
+  font-size: var(--wp--preset--font-size--medium);
+  font-weight: 600;
+  line-height: 1.4;
+  color: #55150e;
+}
+
+.bach300-cu26-1-videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.bach300-cu26-1-video {
+  display: block;
+  width: 424px;
+  max-width: 100%;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.bach300-cu26-1-video:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.bach300-cu26-1-video img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 424 / 263;
+  object-fit: cover;
+}
+
+.page-bach300-cu26-1 .bach300-cu26-1-event p,
+.page-bach300-cu26-1 .bach300-cu26-1-concert p {
+  margin: 0;
+}
+
+.bach300-cu26-1-event__date,
+.bach300-cu26-1-event__title,
+.bach300-cu26-1-concert__date {
+  font-weight: 600;
+}
+
+.bach300-cu26-1-event__note {
+  margin-top: 0.75rem !important;
+  font-style: italic;
+}
+
+.bach300-cu26-1-concert {
+  margin-bottom: 1.75rem;
+}
+
+.bach300-cu26-1-concert:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .bach300-cu26-1-video {
+    width: 100%;
+  }
+}
