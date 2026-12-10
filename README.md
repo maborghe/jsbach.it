@@ -1,42 +1,17 @@
-# jsbach_it Plugin — Build Instructions
+# jsbach.it deployment
 
-## Prerequisites
+Only the code lives here; WordPress core comes from the `wordpress:php8.3-apache` image and the database is created from scratch on first start.
 
-- Node.js and npm installed
-- Docker running (`docker compose up -d` from the repo root)
-- WordPress available at http://localhost:8000
+- `src/themes/jsbach`, `src/plugins/*`, `src/uploads` are bind-mounted into the container (edit them on the host).
+- `src/plugins/jsbach_it/data/{Libri,Concerti}.csv` are imported into SQL tables on first activation.
+- `docker/entrypoint.sh` installs WordPress with WP-CLI, activates theme/plugins and `docker/seed-pages.php` creates the pages missing from the plugin hooks.
 
-## Rebuild the plugin after editing block source files
-
-Run the following from the plugin directory:
-
-```bash
-cd wordpress_data/wp-content/plugins/jsbach_it
-npm run build
+## Deploy
 ```
-
-This compiles all block source files (including `src/side-heading/style.scss`) into `build/`.
-
-WordPress loads assets directly from the `build/` directory, so **no WordPress cache flush or server restart is needed** — just reload http://localhost:8000 in your browser (hard-refresh with Ctrl+Shift+R if the old styles persist).
-
-## Watch mode (rebuild on every save)
-
-```bash
-cd wordpress_data/wp-content/plugins/jsbach_it
-npm start
+cp .env.example .env   # set SITE_URL, passwords
+docker compose up -d --build
 ```
-
-Leave this running while you work; the build updates automatically on each file save.
-
-## Directory layout
-
-| Path | Purpose |
-|------|---------|
-| `src/<block-name>/` | Block source files (JS, SCSS, PHP) |
-| `build/<block-name>/` | Compiled output (committed to git) |
-| `jsbach_it.php` | Plugin entry point — registers blocks |
-
-## Bibliografia import
-
-The `jsbach_it` plugin owns the WordPress SQL table for `/bibliografia`.
-Docker mounts the Wix export from `../Libri.csv` to `/var/www/Libri.csv`; on activation or first request the plugin imports it into the prefix-aware `jsbach_bibliografia` table and re-imports when the CSV hash changes.
+Admin: `${SITE_URL}/wp-admin`. To start over with an empty DB: `docker compose down -v`.
+When a domain + HTTPS are in place, change `SITE_URL` and run
+`docker compose exec wordpress wp --allow-root option update home <url>; ... siteurl <url>`.
+`src/uploads` gets chown'd to www-data by the entrypoint.
