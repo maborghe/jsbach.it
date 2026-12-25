@@ -30,3 +30,22 @@ function jsbach_banner_picture( array $banner ) {
     </picture>
     <?php
 }
+
+/**
+ * Browser tab icon, shipped with the theme. Without a site icon WordPress shows its own logo.
+ * An icon chosen in wp-admin still takes precedence.
+ */
+add_filter( 'get_site_icon_url', function( $url, $size ) {
+    // Not `$url`: for /favicon.ico it already holds the WordPress logo as a fallback.
+    if ( get_option( 'site_icon' ) ) {
+        return $url;
+    }
+
+    foreach ( [ 32, 180, 192 ] as $available ) {
+        if ( $size <= $available ) {
+            return get_theme_file_uri( "assets/icon-$available.png" );
+        }
+    }
+
+    return get_theme_file_uri( 'assets/icon-270.png' );
+}, 10, 2 );
