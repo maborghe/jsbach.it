@@ -1,5 +1,5 @@
 <?php
-// Shared layout of the Clavier-Übung part pages (/bach300/cu26-1, /bach300/cu26-2).
+// Shared layout of the Clavier-Übung part pages (/bach300/cu26-1 to cu26-3).
 // $args['data_file']: file name in the jsbach_it plugin's data folder.
 get_header();
 
@@ -72,6 +72,7 @@ $render_link_tiles = static function ( array $items, $new_tab = false ) {
             </section>
         <?php endforeach; ?>
 
+        <?php if ( ! empty( $data['interviews'] ) ) : ?>
         <section class="chi-siamo-wrapper bach300-cu26-section">
             <h2 class="chi-siamo-title"><?php echo esc_html( $data['interviews']['title'] ); ?></h2>
             <div class="chi-siamo-text">
@@ -89,13 +90,16 @@ $render_link_tiles = static function ( array $items, $new_tab = false ) {
                 </div>
             </div>
         </section>
+        <?php endif; ?>
 
+        <?php if ( ! empty( $data['rubriche'] ) ) : ?>
         <section class="chi-siamo-wrapper bach300-cu26-section">
             <h2 class="chi-siamo-title"><?php echo esc_html( $data['rubriche']['title'] ); ?></h2>
             <div class="chi-siamo-text">
                 <?php $render_link_tiles( $data['rubriche']['items'] ); ?>
             </div>
         </section>
+        <?php endif; ?>
 
         <?php if ( ! empty( $data['initiatives'] ) ) : ?>
             <section class="chi-siamo-wrapper bach300-cu26-section">
@@ -116,6 +120,7 @@ $render_link_tiles = static function ( array $items, $new_tab = false ) {
             </section>
         <?php endif; ?>
 
+        <?php if ( ! empty( $data['concerts'] ) ) : ?>
         <section class="chi-siamo-wrapper bach300-cu26-section">
             <h2 class="chi-siamo-title"><?php echo esc_html( $data['concerts']['title'] ); ?></h2>
             <div class="chi-siamo-text">
@@ -129,6 +134,7 @@ $render_link_tiles = static function ( array $items, $new_tab = false ) {
                 <?php endforeach; ?>
             </div>
         </section>
+        <?php endif; ?>
 
         <?php foreach ( $data['tile_sections'] as $section ) : ?>
             <?php foreach ( $section['items'] as $item ) : ?>
