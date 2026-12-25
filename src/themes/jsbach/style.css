@@ -1017,6 +1017,27 @@ footer a {
   padding: 0;
 }
 
+.bach300-cu26-modal__close:focus,
+.bach300-cu26-modal__close:focus-visible {
+  outline: none;
+}
+
+/* Scrollable, but without visible scrollbars. */
+.bach300-cu26-modal,
+.bach300-cu26-modal__body {
+  scrollbar-width: none;
+}
+
+.bach300-cu26-modal::-webkit-scrollbar,
+.bach300-cu26-modal__body::-webkit-scrollbar {
+  display: none;
+}
+
+/* No page scrollbar (or background scrolling) behind an open popup. */
+html:has(.bach300-cu26-modal[open]) {
+  overflow: hidden;
+}
+
 .bach300-cu26-modal__title {
   margin: 0 0 1.5rem;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
@@ -6584,4 +6605,12 @@ footer a {
   .bach300-cu26-1-video {
     width: 100%;
   }
+}
+
+/* Framed tiles and video thumbnails, as on the original site. */
+.page-bach300-cu26-part .bach300-cu26-tile img,
+.page-bach300-cu26-part .bach300-cu26-1-video img {
+  box-sizing: border-box;
+  border: 2px solid #000;
+  border-radius: 5px;
 }
