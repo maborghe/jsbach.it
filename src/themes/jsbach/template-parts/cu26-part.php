@@ -1,5 +1,5 @@
 <?php
-// Shared layout of the Clavier-Übung part pages (/bach300/cu26-1 to cu26-3).
+// Shared layout of the Clavier-Übung part pages (/bach300/cu26-1 to cu26-4).
 // $args['data_file']: file name in the jsbach_it plugin's data folder.
 get_header();
 
