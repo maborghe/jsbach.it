@@ -50,7 +50,7 @@ $render_block_text = static function( string $text ) : string {
         [ 'info@jsbach.it', 'www.jsbach.it' ],
         [
             '<a href="mailto:info@jsbach.it">info@jsbach.it</a>',
-            '<a href="https://www.jsbach.it">www.jsbach.it</a>',
+            '<a href="' . esc_url( home_url( '/' ) ) . '">www.jsbach.it</a>',
         ],
         $text
     );

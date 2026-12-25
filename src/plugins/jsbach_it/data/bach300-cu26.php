@@ -17,7 +17,7 @@ HTML,
     'links'  => [
         [
             'label' => '<em>Clavier-Übung</em> I',
-            'url'   => 'https://www.jsbach.it/bach300/cu26-1',
+            'url'   => '/bach300/cu26-1',
         ],
         [
             'label' => '<em>Clavier-Übung</em> II',
@@ -25,11 +25,11 @@ HTML,
         ],
         [
             'label' => '<em>Clavier-Übung</em> III',
-            'url'   => 'https://www.jsbach.it/bach300/cu26-3',
+            'url'   => '/bach300/cu26-3',
         ],
         [
             'label' => '<em>Clavier-Übung</em> IV',
-            'url'   => 'https://www.jsbach.it/bach300/cu26-4',
+            'url'   => '/bach300/cu26-4',
         ],
     ],
     'sections' => [
@@ -43,7 +43,7 @@ HTML,
                     'modal_id'    => 'cu26-premessa',
                     'modal_title' => 'La <em>Clavier-Übung</em>: una premessa',
                     'modal_body'  => <<<'HTML'
-<p>Nel 1725, Johann Sebastian Bach compiva 40 anni. Da due aveva raggiunto la sua ultima stazione esistenziale e professionale, insediandosi come <em>Thomaskantor</em> e <em>Director Chori Musici</em>, come lui stesso volentieri si presentava, della città Lipsia. In quei due anni aveva realizzato la più impressionante produzione di cantate della sua esistenza, culminante nel progetto straordinario delle cantate corali, e aveva composto i suoi primi grandi capolavori sacri: il <a href="https://www.jsbach.it/mag23"><em>Magnificat</em></a> BWV 243 e la <a href="https://www.jsbach.it/bach300/jp24"><em>Passione secondo Giovanni</em></a> BWV 245. Nonostante la mole degli impegni istituzionali e l’impegno, inedito per qualità e quantità, nella musica da chiesa, non aveva dimenticato la sua vocazione originaria e più profonda: quella di <strong>virtuoso delle tastiere</strong>, come il necrologio a ragione sceglierà di definirlo, senza aggiungere altri commenti. L’anno dopo, infatti, diede vita all’<strong>operazione artistica ed editoriale più ambiziosa d’una vita intera</strong>: la <strong><em>Clavier-Übung</em></strong>, la cui prima parte venne anticipata in fascicoli dal <strong>1726</strong>, riproposta nel 1731 e completata dalle tre rimanenti parti entro il 1741.</p>
+<p>Nel 1725, Johann Sebastian Bach compiva 40 anni. Da due aveva raggiunto la sua ultima stazione esistenziale e professionale, insediandosi come <em>Thomaskantor</em> e <em>Director Chori Musici</em>, come lui stesso volentieri si presentava, della città Lipsia. In quei due anni aveva realizzato la più impressionante produzione di cantate della sua esistenza, culminante nel progetto straordinario delle cantate corali, e aveva composto i suoi primi grandi capolavori sacri: il <a href="/mag23"><em>Magnificat</em></a> BWV 243 e la <a href="/bach300/jp24"><em>Passione secondo Giovanni</em></a> BWV 245. Nonostante la mole degli impegni istituzionali e l’impegno, inedito per qualità e quantità, nella musica da chiesa, non aveva dimenticato la sua vocazione originaria e più profonda: quella di <strong>virtuoso delle tastiere</strong>, come il necrologio a ragione sceglierà di definirlo, senza aggiungere altri commenti. L’anno dopo, infatti, diede vita all’<strong>operazione artistica ed editoriale più ambiziosa d’una vita intera</strong>: la <strong><em>Clavier-Übung</em></strong>, la cui prima parte venne anticipata in fascicoli dal <strong>1726</strong>, riproposta nel 1731 e completata dalle tre rimanenti parti entro il 1741.</p>
 <p>Le raccolte sarebbero state organizzate come segue:</p>
 <ul>
   <li><strong>Clavier-Übung I</strong>: sei <em>Partite per clavicembalo</em> BWV 825&ndash;830</li>
@@ -68,7 +68,7 @@ HTML,
                     'type'  => 'link',
                     'image' => '/wp-content/uploads/bach300/cu26/parola-cu.png',
                     'alt'   => 'Parole: Clavier-Übung',
-                    'url'   => 'https://www.jsbach.it/parole/clavier-%C3%BCbung',
+                    'url'   => '/parole/clavier-%C3%BCbung',
                 ],
             ],
         ],

@@ -8,7 +8,7 @@ return [
         'alt' => 'I&S23 - Invenzioni & Sinfonie 2023',
     ],
     'intro'  => <<<'HTML'
-Dopo l'anno dedicato al <a href="https://www.jsbach.it/cbt22">Clavicembalo ben temperato (CBT22)</a>, a tre secoli di distanza dalla redazione del manoscritto autografo delle <em>Invenzioni a due voci</em> e delle <em>Sinfonie a tre voci</em>, JSBach.it - Societ&agrave; Bachiana Italiana celebra questo anniversario promuovendo iniziative, proponendo approfondimenti e curiosit&agrave;, e invitando appassionati, studenti e professionisti a confrontarsi ancora una volta con queste due raccolte di grande valore musicale e didattico.
+Dopo l'anno dedicato al <a href="/bach300/cbt22">Clavicembalo ben temperato (CBT22)</a>, a tre secoli di distanza dalla redazione del manoscritto autografo delle <em>Invenzioni a due voci</em> e delle <em>Sinfonie a tre voci</em>, JSBach.it - Societ&agrave; Bachiana Italiana celebra questo anniversario promuovendo iniziative, proponendo approfondimenti e curiosit&agrave;, e invitando appassionati, studenti e professionisti a confrontarsi ancora una volta con queste due raccolte di grande valore musicale e didattico.
 HTML,
     'cta'    => [
         'title'    => 'SUONA ANCHE TU!',
@@ -24,7 +24,7 @@ HTML,
             ],
             [
                 'label'   => 'Video selezionati',
-                'url'     => 'https://www.jsbach.it/ies23-video',
+                'url'     => '/ies23-video',
                 'variant' => 'secondary',
             ],
         ],
@@ -38,29 +38,29 @@ HTML,
             [
                 'image' => '/wp-content/uploads/bach300/ies23/rubrica-invenzioni.jpg',
                 'alt'   => 'Rubrica sulle Invenzioni',
-                'url'   => 'https://www.jsbach.it/parole/invenzioni',
+                'url'   => '/parole/invenzioni',
             ],
             [
                 'image' => '/wp-content/uploads/bach300/ies23/rubrica-fonti.png',
                 'alt'   => 'Fonti I&S23',
-                'url'   => 'https://www.jsbach.it/ies23-fonti',
+                'url'   => '/ies23-fonti',
             ],
             [
                 'image' => '/wp-content/uploads/bach300/ies23/rubrica-sinfonia.png',
                 'alt'   => 'Rubrica sulle Sinfonie',
-                'url'   => 'https://www.jsbach.it/parole/sinfonia',
+                'url'   => '/parole/sinfonia',
             ],
             [
                 'image' => '/wp-content/uploads/bach300/ies23/rubrica-edizioni-italiane.png',
                 'alt'   => 'Edizioni italiane I&S23',
-                'url'   => 'https://www.jsbach.it/ies23-edizioni-italiane',
+                'url'   => '/ies23-edizioni-italiane',
             ],
         ],
     ],
     'interviews' => [
         'title' => 'INTERVISTE',
         'intro' => <<<'HTML'
-Guarda le interviste dove gli interpreti e studiosi italiani parlano con noi delle <em>Invenzioni</em> &amp; <em>Sinfonie</em>. Per vedere molti altri contenuti, visita le nostre <a href="https://www.jsbach.it/attivita">rubriche</a> e il nostro <a href="https://www.youtube.com/channel/UCM5T_--U_cSATZyNe_yOI3w">canale Youtube</a>.
+Guarda le interviste dove gli interpreti e studiosi italiani parlano con noi delle <em>Invenzioni</em> &amp; <em>Sinfonie</em>. Per vedere molti altri contenuti, visita le nostre <a href="/attivita">rubriche</a> e il nostro <a href="https://www.youtube.com/channel/UCM5T_--U_cSATZyNe_yOI3w">canale Youtube</a>.
 HTML,
         'items' => [
             [
@@ -111,7 +111,7 @@ HTML,
     'initiatives' => [
         'title' => 'INIZIATIVE',
         'intro' => <<<'HTML'
-JSBach.it sar&agrave; lieta di valutare la <a href="https://www.jsbach.it/collaborazioni">collaborazione</a> e la promozione di ulteriori concerti, iniziative e progetti dedicati alle <em>Invenzioni</em> &amp; <em>Sinfonie</em> che saranno proposti scrivendo a <a href="mailto:performance@jsbach.it">performance@jsbach.it</a>.
+JSBach.it sar&agrave; lieta di valutare la <a href="/collaborazioni">collaborazione</a> e la promozione di ulteriori concerti, iniziative e progetti dedicati alle <em>Invenzioni</em> &amp; <em>Sinfonie</em> che saranno proposti scrivendo a <a href="mailto:performance@jsbach.it">performance@jsbach.it</a>.
 HTML,
         'items' => [
             [
