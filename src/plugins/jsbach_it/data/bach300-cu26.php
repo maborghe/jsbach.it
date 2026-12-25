@@ -21,7 +21,7 @@ HTML,
         ],
         [
             'label' => '<em>Clavier-Übung</em> II',
-            'url'   => 'https://www.jsbach.it/bach300/cu26-2',
+            'url'   => '/bach300/cu26-2',
         ],
         [
             'label' => '<em>Clavier-Übung</em> III',

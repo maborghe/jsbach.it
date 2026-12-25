@@ -6518,10 +6518,10 @@ footer a {
 }
 
 /* ==========================================================================
-   Bach300 — CÜ26 Parte I (/bach300/cu26-1)
+   Bach300 — CÜ26 Parte I and II (/bach300/cu26-1, /bach300/cu26-2)
    Reuses the .page-bach300-cu26 section above (tiles, modal, banner).
    ========================================================================== */
-.page-bach300-cu26-1 .bach300-cu26-modal__body h3 {
+.page-bach300-cu26-part .bach300-cu26-modal__body h3 {
   margin: 1.5rem 0 0.75rem;
   font-family: var(--wp--preset--font-family--alegreya, Alegreya, serif);
   font-size: var(--wp--preset--font-size--medium);
@@ -6556,8 +6556,8 @@ footer a {
   object-fit: cover;
 }
 
-.page-bach300-cu26-1 .bach300-cu26-1-event p,
-.page-bach300-cu26-1 .bach300-cu26-1-concert p {
+.page-bach300-cu26-part .bach300-cu26-1-event p,
+.page-bach300-cu26-part .bach300-cu26-1-concert p {
   margin: 0;
 }
 

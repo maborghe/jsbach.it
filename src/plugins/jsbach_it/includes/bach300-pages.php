@@ -78,6 +78,12 @@ function jsbach_it_bach300_pages_bootstrap() {
             'parent_path' => 'bach300',
         ],
         [
+            'path'        => 'bach300/cu26-2',
+            'title'       => 'CÜ26 – Parte II',
+            'template'    => 'page-cu26-2.php',
+            'parent_path' => 'bach300',
+        ],
+        [
             'path'        => 'bach300/jp24',
             'title'       => 'JP24',
             'template'    => 'page-jp24.php',
