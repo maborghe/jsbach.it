@@ -24,7 +24,7 @@ $menu = [
 		'submenu' => [
 			[ 'label' => 'Bach300',                    'url' => '/bach300' ],
 			[ 'label' => 'Caffè con JSBach.it',        'url' => '/caffe-con-bach' ],
-			[ 'label' => 'JSBach.it consiglia\u2026',  'url' => '/jsbach-it-consiglia' ],
+			[ 'label' => 'JSBach.it consiglia...',  'url' => '/jsbach-it-consiglia' ],
 			[ 'label' => 'A scuola con JSBach.it',     'url' => '/a-scuola-con-jsbach-it' ],
 			[ 'label' => 'In sala con JSBach.it',      'url' => '/insalaconjsbach' ],
 			[ 'label' => 'Ricerca',                    'url' => '/ricerca' ],
